@@ -370,7 +370,8 @@
       usedQuestionIds,
       activeQuestion: {
         ...active,
-        revealed: true,
+        // The audience still has to guess, so the answer stays hidden until the host reveals it.
+        revealed: outcome === "audience" ? active.revealed : true,
         resolved: true,
         outcome,
       },
