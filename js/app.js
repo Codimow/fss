@@ -2991,6 +2991,38 @@ const BTN_SECONDARY = cn(
     ).filter((el) => el.offsetParent !== null);
   }
 
+  // Keeps the whole open question on screen. Shrinks it (down to 75%) when it is taller than
+  // the window, then scrolls only as far as needed to show its last button.
+  let questionOnScreen = false;
+  function fitQuestion() {
+    const stage = document.getElementById("main-stage");
+    if (!stage) return;
+    const { activeQuestion, rapid } = store.session;
+    stage.style.zoom = "";
+    if (!activeQuestion && !(rapid && !rapid.finished)) {
+      if (questionOnScreen) window.scrollTo(0, 0);
+      questionOnScreen = false;
+      return;
+    }
+    questionOnScreen = true;
+    const room = window.innerHeight - 16;
+    const height = stage.getBoundingClientRect().height;
+    // Narrow screens stack the question into one long column, where shrinking would not help.
+    if (height > room && window.innerWidth >= 900) stage.style.zoom = String(Math.max(0.75, room / height));
+    const box = stage.getBoundingClientRect();
+    const top = box.top + window.scrollY;
+    const target = Math.min(top - 8, box.bottom + window.scrollY + 8 - window.innerHeight);
+    window.scrollTo({
+      top: Math.max(0, target),
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+    });
+  }
+  window.addEventListener("resize", fitQuestion);
+  // Pictures and clips change the height after they load.
+  for (const type of ["load", "loadedmetadata"]) {
+    document.getElementById("main-stage")?.addEventListener(type, fitQuestion, true);
+  }
+
   function renderAll() {
     const s = store.session;
     const round = getRound(s.activeRoundId) ?? ROUNDS[0];
@@ -3034,6 +3066,7 @@ const BTN_SECONDARY = cn(
     }
 
     renderModal();
+    fitQuestion();
     if (focusAction && focusTeamId && !modal) {
       document.querySelector(`[data-action="${focusAction}"][data-team-id="${focusTeamId}"]`)?.focus({ preventScroll: true });
     }
