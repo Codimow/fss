@@ -370,3 +370,39 @@ figcaption { text-align: center; padding: 10px; }
   .toolbar nav { display: grid; grid-template-columns: 1fr 1fr; text-align: center; }
   .shortcuts { grid-template-columns: auto; }
 }
+
+/* Credits popup: quiz masters and mentor side by side, then developers, then helping hands.
+   Every person card is one size: two fit in a top box, and --card is used everywhere. */
+.credits {
+  --pad: clamp(12px,2vw,20px);
+  --gap: clamp(8px,1.6vw,18px);
+  --card: calc((100cqw - 18px) / 4 - var(--pad) - var(--gap) / 2);
+  container-type: inline-size;
+  margin-top: 18px;
+}
+.credits-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.credits-grid > div { padding: var(--pad); border-radius: 12px; background: var(--tint); }
+.credit-devs, .credit-helpers { grid-column: 1 / -1; }
+.credits h3 { margin: 0 0 14px; font-size: 1.35rem; }
+.people { display: grid; grid-auto-flow: column; grid-auto-columns: var(--card); justify-content: center; gap: var(--gap); margin: 0; padding: 0; list-style: none; }
+.people li {
+  padding: clamp(5px,.8vw,9px);
+  border-radius: 12px;
+  background: white;
+  box-shadow: 4px 5px var(--accent);
+  font: 700 clamp(.9rem,1.8vw,1.15rem)/1.2 Space,sans-serif;
+  letter-spacing: -.03em;
+  text-align: center;
+}
+.people img { width: 100%; height: auto; aspect-ratio: 366 / 455; object-fit: cover; border-radius: 7px; }
+.people img[src$=".svg"] { object-fit: contain; }
+.people span { display: block; padding: .6em .1em .35em; }
+@media (max-width: 670px) {
+  .credits { --card: calc((100cqw - 2 * var(--pad) - var(--gap)) / 2); }
+  .credits-grid { grid-template-columns: 1fr; }
+  .people { grid-auto-flow: row; grid-template-columns: repeat(auto-fit,var(--card)); }
+}
+/* Room for two-line names, so wrapped and unwrapped cards match. */
+@media (max-width: 1100px) {
+  .people span { min-height: calc(2.4em + .95em); }
+}
