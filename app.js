@@ -2683,7 +2683,7 @@ const BTN_SECONDARY = cn(
     const sizeCls = { sm: "max-w-md", md: "max-w-lg", lg: "max-w-2xl" }[size];
     const dialogArt = !ART
       ? ""
-      : /rules|session/i.test(eyebrow ?? "")
+      : /rules|session/i.test(`${eyebrow} ${title}`)
         ? ART.trophy(46)
         : /adjust/i.test(eyebrow ?? "")
           ? ART.bankFriend(46)
@@ -2780,64 +2780,13 @@ const BTN_SECONDARY = cn(
       });
     } else if (modal.kind === "rules") {
       const round = getRound(s.activeRoundId) ?? ROUNDS[0];
-      const roundNumber = ROUNDS.findIndex((r) => r.id === round.id) + 1;
       const bodyHtml = `
-        <div class="grid gap-8 md:grid-cols-[minmax(0,1.5fr)_minmax(210px,0.85fr)]">
-          <div>
-            <h3 class="text-[13px] font-bold text-gold">How the round runs</h3>
-            <ul class="mt-3 space-y-2.5">
-              ${round.rules
-                .map(
-                  (rule, idx) => `
-                  <li class="flex gap-3 text-[16px] leading-relaxed text-ivory">
-                    <span class="w-6 shrink-0 pt-px font-display text-[22px] font-bold leading-none text-gold">${idx + 1}</span>
-                    <span>${esc(rule)}</span>
-                  </li>
-                `
-                )
-                .join("")}
-            </ul>
-          </div>
-          <div class="rounded-2xl bg-raised p-5">
-            <h3 class="text-[13px] font-bold text-gold">Scoring</h3>
-            <dl class="mt-3.5 space-y-2.5">
-              <div class="flex items-baseline justify-between gap-3">
-                <dt class="text-[13px] text-muted">Correct answer</dt>
-                <dd class="font-mono text-[14px] leading-none tabular-nums text-correct">+${round.scoring.correct}</dd>
-              </div>
-              <div class="flex items-baseline justify-between gap-3">
-                <dt class="text-[13px] text-muted">Passed answer</dt>
-                <dd class="font-mono text-[14px] leading-none tabular-nums text-ivory">${
-                  round.scoring.pass !== undefined ? `+${round.scoring.pass}` : "—"
-                }</dd>
-              </div>
-              <div class="flex items-baseline justify-between gap-3">
-                <dt class="text-[13px] text-muted">Wrong answer</dt>
-                <dd class="font-mono text-[14px] leading-none tabular-nums text-penalty">${
-                  round.scoring.penalty ? `−${round.scoring.penalty}` : "0"
-                }</dd>
-              </div>
-              <div class="flex items-baseline justify-between gap-3 border-t border-white/6 pt-2.5">
-                <dt class="text-[13px] text-muted">Clock</dt>
-                <dd class="font-mono text-[12px] leading-none tabular-nums text-secondary">${Array.from(
-                  new Set(round.timers)
-                )
-                  .map((t) => `${t}s`)
-                  .join(" · ")}</dd>
-              </div>
-            </dl>
-            <p class="mt-3 border-t border-white/6 pt-3 text-[12px] leading-relaxed text-muted">${[
-              round.scoring.transferable ? "Transferable" : "No passing",
-              round.scoring.audience ? "Audience fallback" : null,
-            ]
-              .filter(Boolean)
-              .join(" · ")}</p>
-          </div>
-        </div>
+        <ol class="rules-list">
+          ${round.rules.map((rule, idx) => `<li><span>${idx + 1}</span><p>${esc(rule)}</p></li>`).join("")}
+        </ol>
       `;
       root.innerHTML = renderDialogShell({
-        eyebrow: `Round ${String(roundNumber).padStart(2, "0")} rules`,
-        title: round.name,
+        title: `${round.name} rules`,
         bodyHtml,
         size: "lg",
       });

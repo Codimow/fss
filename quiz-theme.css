@@ -420,3 +420,32 @@ button.mic-control:hover:not(:disabled) { text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) {
   *, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Rules popup: wide, blue header like the round panel, one outlined row per rule. */
+#dialog-root [role="dialog"]:has(.rules-list) { max-width: min(1080px, 100%); }
+[role="dialog"]:has(.rules-list) > div:first-child { background: var(--gold); border-bottom: var(--rim); align-items: center; }
+[role="dialog"]:has(.rules-list) > div:first-child > div { align-items: center; gap: 18px; }
+[role="dialog"]:has(.rules-list) #dialog-title { color: #fff; margin: 0; font-size: clamp(26px, 3vw, 40px); }
+[role="dialog"]:has(.rules-list) [data-action="close-modal"] { background: #fff; color: var(--ivory); border: var(--rim); box-shadow: 3px 3px var(--ivory); flex: none; }
+.rules-list { display: grid; gap: clamp(8px, 1.3vh, 14px); }
+.rules-list li {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 1.6vw, 20px);
+  padding: clamp(6px, 1.1vh, 14px) clamp(12px, 1.4vw, 18px);
+  background: var(--raised);
+  border-radius: 14px;
+}
+.rules-list span {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: clamp(36px, 5vh, 48px);
+  aspect-ratio: 1;
+  background: var(--sun);
+  border: var(--rim);
+  border-radius: 12px;
+  box-shadow: 3px 3px var(--ivory);
+  font: 700 clamp(18px, 2.6vh, 24px)/1 var(--font-display);
+}
+.rules-list p { font-size: clamp(17px, 2.5vh, 22px); line-height: 1.4; text-wrap: pretty; }
