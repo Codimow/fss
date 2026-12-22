@@ -1,0 +1,51 @@
+/* Nepal Premier League round: a mascot for each question, in the quiz's own style. */
+[data-question-id="npl_1"], [data-question="npl_1"] { --tint: #ffe6cf; --art: url(pics/npl/chitwan.svg); --name: "Chitwan Rhinos"; }
+[data-question-id="npl_2"], [data-question="npl_2"] { --tint: #ffe0ee; --art: url(pics/npl/janakpur.svg); --name: "Janakpur Bolts"; }
+[data-question-id="npl_3"], [data-question="npl_3"] { --tint: #d9efff; --art: url(pics/npl/karnali.svg); --name: "Karnali Yaks"; }
+[data-question-id="npl_4"], [data-question="npl_4"] { --tint: #ffe0de; --art: url(pics/npl/lumbini.svg); --name: "Lumbini Lions"; }
+[data-question-id="npl_5"], [data-question="npl_5"] { --tint: #f7e3e7; --art: url(pics/npl/pokhara.svg); --name: "Pokhara Avengers"; }
+[data-question-id="npl_6"], [data-question="npl_6"] { --tint: #eee3fa; --art: url(pics/npl/kathmandu.svg); --name: "Kathmandu Gorkhas"; }
+[data-question-id="npl_7"], [data-question="npl_7"] { --tint: #e8e2ff; --art: url(pics/npl/sudurpaschim.svg); --name: "Sudurpaschim Royals"; }
+[data-question-id="npl_8"], [data-question="npl_8"] { --tint: #fff0c2; --art: url(pics/npl/biratnagar.svg); --name: "Biratnagar Kings"; }
+
+#main-stage [data-round="npl"] [data-action="open-question"] {
+  position: relative; justify-content: flex-end; overflow: hidden; gap: 0; min-height: 190px; padding: 8px 8px 10px;
+  border: 3px solid var(--ivory); background: var(--art) center 58% / auto 68% no-repeat, var(--tint); color: var(--ivory);
+}
+#main-stage [data-round="npl"] [data-action="open-question"]::before { content: var(--name); order: 2; font: 700 clamp(13px, 1.15vw, 20px)/1.15 var(--font-display); letter-spacing: -.02em; }
+#main-stage [data-round="npl"] [data-action="open-question"] .font-display { position: absolute; top: 10px; left: 14px; font-size: clamp(30px, 3vw, 54px); color: var(--ivory); text-shadow: none; }
+#main-stage [data-round="npl"] .tile-spark { top: 14px; right: 14px; }
+#main-stage [data-round="npl"] [data-action="open-question"] > span:last-child:not(.font-display, .tile-spark) { position: absolute; top: 12px; right: 12px; }
+#main-stage [data-round="npl"] [data-action="open-question"]:hover:not(:disabled) { background-size: auto 73%; }
+#main-stage [data-round="npl"] [data-action="open-question"]:disabled { filter: grayscale(1); opacity: .5; }
+
+@media (min-width: 1100px) {
+  #main-stage [data-question^="npl"] > .panel { position: relative; }
+  #main-stage [data-question^="npl"] > .panel > div { margin-left: clamp(210px, 20vw, 320px); }
+  #main-stage [data-question^="npl"] > .panel::before {
+    content: var(--name); position: absolute; inset: 0 auto 0 0; width: clamp(210px, 20vw, 320px); display: flex; align-items: flex-end; justify-content: center; padding: 0 10px 22px; text-align: center;
+    background: var(--art) center 45% / 96% auto no-repeat, var(--tint); font: 700 clamp(17px, 1.5vw, 26px)/1.15 var(--font-display); color: var(--ivory);
+  }
+}
+/* SIX and OUT */
+.npl-fx { position: fixed; inset: 0; z-index: 90; pointer-events: none; overflow: hidden; display: grid; place-items: center; }
+.npl-fx strong { font: 900 clamp(110px, 24vw, 380px)/1 "Archivo Black", "Arial Black", sans-serif; color: #ffc52e; -webkit-text-stroke: .1em #06092a; paint-order: stroke fill; filter: drop-shadow(.05em .08em 0 #06092a); rotate: -6deg; }
+.npl-fx.out strong { color: #ff4d5e; }
+.npl-fx svg { position: absolute; }
+.npl-fx .ball { left: 0; bottom: 0; width: 130px; }
+.npl-fx .stumps { bottom: 0; width: min(46vw, 520px); overflow: visible; }
+.npl-fx strong { animation: npl-slam 1.6s cubic-bezier(.2, 1.4, .4, 1) both; }
+.npl-fx .ball { animation: npl-six 1.3s cubic-bezier(.3, .6, .6, 1) both; }
+.npl-fx .stump { transform-box: fill-box; transform-origin: 50% 100%; animation: npl-fall .9s .12s cubic-bezier(.4, 0, .7, 1) both; }
+.npl-fx .stump:nth-of-type(1) { --turn: -48deg; --move: -70px; }
+.npl-fx .stump:nth-of-type(2) { --turn: 14deg; --move: 20px; }
+.npl-fx .stump:nth-of-type(3) { --turn: 56deg; --move: 90px; }
+.npl-fx .bail { animation: npl-bail 1s .12s ease-out both; }
+.npl-fx .bail + .bail { --side: 1; }
+@keyframes npl-slam { 0% { opacity: 0; scale: 3; } 18%, 75% { opacity: 1; scale: 1; } 100% { opacity: 0; scale: 1.15; } }
+@keyframes npl-six { from { transform: translate(5vw, -5vh) rotate(0); scale: 1.6; } 45% { transform: translate(48vw, -92vh) rotate(720deg); scale: 1; } to { transform: translate(108vw, -60vh) rotate(1500deg); scale: .3; } }
+@keyframes npl-fall { to { transform: translate(var(--move), 30px) rotate(var(--turn)); } }
+@keyframes npl-bail { to { transform: translate(calc(var(--side, -1) * 190px), -260px) rotate(calc(var(--side, -1) * 540deg)); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .npl-fx { display: none; }
+}

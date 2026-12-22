@@ -2007,7 +2007,7 @@ const BTN_SECONDARY = cn(
     }
 
     return `
-      <section class="round-board stage-in" aria-labelledby="round-name">
+      <section class="round-board stage-in" data-round="${round.id}" aria-labelledby="round-name">
         <div class="round-info">
           <nav class="round-switch" aria-label="Round controls">
             <button type="button" data-action="open-rounds" aria-haspopup="dialog">
@@ -2291,7 +2291,7 @@ const BTN_SECONDARY = cn(
     const imgSrc = normalizeAssetPath(q.image);
 
     return `
-      <div class="stage-in">
+      <div class="stage-in" data-round="${round.id}" data-question="${esc(q.id)}">
         <div class="panel overflow-hidden">
           <div class="flex items-start justify-between gap-4 border-b border-white/6 px-6 py-5">
             <div class="min-w-0">
