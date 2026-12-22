@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 343" stroke-linejoin="round" fill-rule="evenodd">
+  <title>Quiz Mania</title>
+  <defs>
+    <g id="quiz">
+      <path d="M60 79Q60 12 127 12Q194 12 194 79Q194 116 174 130L196 151H145L138 145L126 146Q60 146 60 79ZM104 79Q104 114 125 114L111 96H147Q150 91 150 79Q150 46 127 46Q104 46 104 79Z"/>
+      <path d="M201 15H244V91Q244 111 261 111Q278 111 278 91V15H321V93Q321 146 261 146Q201 146 201 93Z"/>
+      <path d="M330 15H374V143H330Z"/>
+      <path d="M383 15H494V45L438 109H495V143H381V111L437 49H383Z"/>
+    </g>
+    <g id="mania">
+      <path d="M35 152H85L102 213L120 152H169V277H132V207L113 277H91L72 207V277H35Z"/>
+      <path id="letter-a" d="M177 277L214 152H266L302 277H260L254 255H224L219 277ZM229 227H250L240 184Z"/>
+      <path d="M310 152H348L384 219V152H421V277H383L347 211V277H310Z"/>
+      <path d="M430 152H470V277H430Z"/>
+      <use href="#letter-a" x="301"/>
+      <path d="M597 289L588 312Q376 278 43 317Q283 275 597 289Z"/>
+    </g>
+    <path id="glint" d="M0-35Q5-5 29 0Q5 5 0 35Q-5 5-29 0Q-5-5 0-35Z"/>
+  </defs>
+  <g transform="translate(29 0) skewX(-7)">
+    <g transform="translate(3 10)" fill="#071f46" stroke="#071f46" stroke-width="14">
+      <use href="#quiz"/>
+      <use href="#mania" transform="translate(-8 10) scale(.935 1)"/>
+    </g>
+    <g stroke="#071f46" stroke-width="13" fill="#071f46">
+      <use href="#quiz"/>
+      <use href="#mania" transform="translate(-8 10) scale(.935 1)"/>
+    </g>
+    <use href="#quiz" fill="#a1d7ff" y="5"/>
+    <use href="#quiz" fill="#fff"/>
+    <g transform="translate(-8 10) scale(.935 1)">
+      <use href="#mania" fill="#e78013" y="5"/>
+      <use href="#mania" fill="#ffc52e"/>
+      <path fill="#ffe684" d="M41 157H80L82 164H41ZM124 157H163V164H122ZM218 157H262L264 164H216ZM316 157H344L348 164H316ZM390 157H415V164H390ZM436 157H464V164H436ZM519 157H563L565 164H517Z"/>
+    </g>
+  </g>
+  <g fill="#ffc52e" stroke="#071f46" stroke-width="4">
+    <use href="#glint" transform="translate(35 76) scale(.91)"/>
+    <use href="#glint" transform="translate(545 105) scale(.72)"/>
+  </g>
+</svg>

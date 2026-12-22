@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="#071f46">
+  <title>Green Emeralds — a winged emerald with a four-point star</title>
+  <path d="M64 3L90 19L102 39L127 22L120 56L112 62L113 74L95 87L96 95L64 124L32 95L33 87L15 74L16 62L8 56L1 22L26 39L38 19Z"/>
+  <g id="wing">
+    <path fill="#26d990" d="M9 35L40 53L51 82L13 53Z"/>
+    <path fill="#a1ffd1" d="M9 35L40 53L44 62L11 44Z"/>
+    <path fill="#04ad74" d="M21 65L52 86L55 98L20 71ZM38 91L64 108V117Z"/>
+    <path fill="#fff" d="M17 45L42 59L48 70Z"/>
+  </g>
+  <use href="#wing" transform="translate(128) scale(-1 1)"/>
+  <path fill="#05b879" d="M64 10L86 24L98 45L64 104L30 45L42 24Z"/>
+  <path fill="#7bffc5" d="M64 10L86 24L67 20L54 39L30 45L42 24Z"/>
+  <path fill="#e3fff3" d="M42 24L64 10L54 33ZM30 45L42 24L47 31Z"/>
+  <path fill="#08855d" d="M64 10L86 24L74 42L64 24ZM30 45L49 59L64 104Z"/>
+  <path fill="#66ffba" d="M98 45L79 59L64 104Z"/>
+  <path fill="#1be595" d="M98 45L86 24L78 39ZM64 64L75 62L64 104Z"/>
+  <path d="M64 15L79 36L101 43L80 58L64 94L48 58L27 43L49 36Z"/>
+  <path fill="#00805a" d="M64 24L76 40L90 45L76 55L64 84L52 55L38 45L52 40Z"/>
+  <path fill="#0bdd96" d="M64 24L76 40L90 45L64 50L52 55L38 45L52 40Z"/>
+  <path fill="#fff" d="M64 25L69 42L84 46L69 51L64 72L59 51L44 46L59 42Z"/>
+</svg>

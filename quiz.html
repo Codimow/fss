@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" class="geist_a71539c9-module__T19VSG__variable geist_mono_8d43a2aa-module__8Li5zG__variable barlow_condensed_52ccbb71-module__LztbYG__variable h-full antialiased">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07488e">
+<title>Quiz Control Desk | Fluorescent Secondary School 2083</title>
+<meta name="description" content="Local quizmaster console for the Fluorescent Secondary School Quiz Competition 2083.">
+<link rel="icon" href="favicon.ico" sizes="256x256" type="image/x-icon">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="quiz-theme.css">
+<link rel="stylesheet" href="quiz-controls.css">
+</head>
+<body class="min-h-full layout-desk">
+<div class="relative min-h-screen">
+  <div class="relative z-10 mx-auto w-full max-w-[1800px] px-4 py-4 sm:px-5 lg:px-6">
+    <div id="header-slot"></div>
+    <div class="mt-5" id="scoreboard-slot"></div>
+    <div id="layout">
+      <main id="main-stage" class="min-w-0"></main>
+    </div>
+    <footer class="desk-footer mt-8 flex flex-wrap items-center justify-between gap-x-5 gap-y-2 border-t border-white/10 px-1 py-4 text-[12px] text-muted">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span class="inline-flex items-center gap-2"><svg width="18" height="18" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0"><path d="M22 12 H42 V26 a10 10 0 0 1 -20 0 Z" fill="#f2b71d" stroke="#0b1530" stroke-width="3" stroke-linejoin="round"/><path d="M22 15 h-6 a6 6 0 0 0 6 8" fill="none" stroke="#0b1530" stroke-width="3"/><path d="M42 15 h6 a6 6 0 0 1 -6 8" fill="none" stroke="#0b1530" stroke-width="3"/><path d="M32 36 v6" stroke="#0b1530" stroke-width="3"/><path d="M24 50 h16 l3 6 h-22 z" fill="#1aa3e8" stroke="#0b1530" stroke-width="3" stroke-linejoin="round"/></svg>Fluorescent Secondary School &middot; Quiz 2083</span>
+        <a href="index.html" class="font-medium text-secondary transition-colors hover:text-gold">&larr; Main menu</a>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-3.5 gap-y-1.5">
+        <span><kbd class="kbd">Space</kbd> clock</span>
+        <span><kbd class="kbd">R</kbd> answer</span>
+        <span><kbd class="kbd">U</kbd> undo</span>
+        <span><kbd class="kbd">Esc</kbd> dialogs</span>
+      </div>
+    </footer>
+  </div>
+</div>
+<div id="dialog-root"></div>
+<script src="data.js"></script>
+<script src="quiz-art.js"></script>
+<script src="winners.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
+

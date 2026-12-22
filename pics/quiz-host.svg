@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="host-title host-description" fill="none" stroke="#102b51" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <title id="host-title">The Quizmaster</title>
+  <desc id="host-description">A smiling student quiz host in a royal blue blazer, holding a microphone and a golden question card.</desc>
+  <defs>
+    <path id="host-jacket" d="M195 314c-49 5-90 25-106 62-12 28-16 61 2 79 23 24 91 33 167 33 75 0 143-10 166-34 18-20 10-56-3-82-17-34-55-52-105-58z"/>
+    <clipPath id="host-jacket-clip"><use href="#host-jacket"/></clipPath>
+    <path id="host-face" d="M162 149c-5-47 21-72 64-76 46-20 102-10 122 28 16 29 15 73 11 111-4 38-27 65-61 76-38 14-82-3-107-25-22-21-31-47-31-74z"/>
+    <clipPath id="host-face-clip"><use href="#host-face"/></clipPath>
+    <g id="host-spark" fill="#ffc52e" stroke-width="4.5"><path d="M0-13C2-5 5-2 12 0 5 2 2 5 0 13-2 5-5 2-12 0-5-2-2-5 0-13Z"/></g>
+  </defs>
+
+  <!-- A compact blazer silhouette keeps the character clear at small sizes. -->
+  <use href="#host-jacket" fill="#2476df"/>
+  <g clip-path="url(#host-jacket-clip)" stroke="none">
+    <path d="M82 421c18 32 80 48 175 48 97 0 160-18 181-51v88H72z" fill="#1552aa"/>
+    <path d="M87 391c23-43 57-57 109-61l-13-19c-54 4-91 28-106 68zm236-66c42 9 79 26 99 57l10-18-77-49z" fill="#4398f1"/>
+  </g>
+  <path d="M210 324c30-10 67-10 103 1l-12 157h-94z" fill="#122b50"/>
+  <path d="M223 267c28 10 53 11 78 0l5 55c-13 19-30 30-47 34-19-4-36-17-49-33z" fill="#eaa16c"/>
+  <path d="M224 278c22 13 50 17 78 5l1 22c-25 14-54 3-80-14z" fill="#cc7d52" stroke="none"/>
+  <path d="m213 313 45 40-29 23-30-43zm92 0-47 40 31 23 29-44z" fill="#24466d" stroke-width="5"/>
+  <path d="M258 355v104" stroke="#496686" stroke-width="4"/>
+  <circle cx="273" cy="391" r="4" fill="#90abc4" stroke="none"/>
+  <circle cx="273" cy="427" r="4" fill="#90abc4" stroke="none"/>
+  <path d="m198 312 16 14c5 35 23 92 44 156l-47-15-49-79 22-13-23-28z" fill="#3b94ef" stroke-width="6"/>
+  <path d="m317 312-16 14c-5 35-22 92-43 156l45-15 50-79-22-13 23-28z" fill="#3288e7" stroke-width="6"/>
+  <path d="m178 351 16-21m-15 65 32 48m128-94-15-19" stroke="#8dceff" stroke-width="4"/>
+  <circle cx="341" cy="350" r="12" fill="#ffc52e" stroke-width="4"/>
+  <path d="m341 343 2 5 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z" fill="#102b51" stroke="none"/>
+
+  <!-- The tilted head gives the host an inviting, animated expression. -->
+  <g transform="rotate(-5 260 180)">
+    <path d="M353 173c24-15 35 3 28 26-4 15-14 24-29 23" fill="#eaa16c"/>
+    <path d="M367 183q10 3 0 20" stroke="#ba6b4b" stroke-width="4"/>
+    <use href="#host-face" fill="#efac78"/>
+    <g clip-path="url(#host-face-clip)" stroke="none">
+      <path d="M313 78c32 30 37 62 33 108-4 53-26 84-65 96-22 6-49 2-70-6 30 28 79 32 116 10 31-17 47-53 48-94l-8-106z" fill="#dd915e"/>
+      <path d="M174 137c17-38 59-51 104-40-30-26-86-18-108 16z" fill="#ffc992"/>
+      <path d="M179 209c2-22 14-33 33-34-17-2-34 5-39 19zm65 60c14 4 29 4 43-1-10 13-30 14-43 1z" fill="#ffc18a"/>
+    </g>
+    <use href="#host-face"/>
+
+    <path d="M157 177c-20-19-25-40-15-64-22-11-20-28-7-38 12-13 24-14 31-16l-15-7c23-20 56-21 79-12 43-21 103-4 128 23 20 14 31 30 31 37 11 8 18 8 25 1-1 20-15 25-28 25 3 22-9 43-26 55l-7-34c-7-23-29-34-29-34-32-22-74-21-94-7-23 26-40 31-56 34l-6 34z" fill="#102b51"/>
+    <path d="M143 110c21-32 50-52 86-55 34-8 71 2 92 16-37-12-68-10-93 5-31 20-54 37-85 34z" fill="#284b74" stroke="none"/>
+    <path d="M159 96c17-20 38-29 61-32-20 9-37 22-53 34z" fill="#54789a" stroke="none"/>
+    <path d="M244 47c42-2 86 14 112 42-36-19-72-30-112-42z" fill="#34577d" stroke="none"/>
+    <path d="M165 139q18-1 31-11l-31 43-6-16zm157-44q31 11 44 37l-1 24c-7-26-20-42-43-61z" fill="#284b74" stroke="none"/>
+    <path d="M159 176c-12-22-33-17-32 6 0 24 14 39 33 38" fill="#efac78"/>
+    <path d="M139 181q7-13 16 11-12-2-10 9" stroke="#bc6b4d" stroke-width="4"/>
+
+    <path d="M183 148q21-19 46-4m55-4q21-13 38 3" stroke="#102b51" stroke-width="9"/>
+    <path d="M186 174c4-23 31-27 46-10 7 8 8 15 2 21-13 12-35 10-48-11z" fill="#fffdf7" stroke-width="4.5"/>
+    <path d="M279 169c7-21 30-24 43-4 6 8 5 15-2 20-13 8-32 4-41-16z" fill="#fffdf7" stroke-width="4.5"/>
+    <ellipse cx="214" cy="174" rx="12" ry="16" fill="#704534" stroke="none"/>
+    <ellipse cx="303" cy="172" rx="11.5" ry="15.5" fill="#704534" stroke="none"/>
+    <ellipse cx="214" cy="171" rx="8.5" ry="12" fill="#102b51" stroke="none"/>
+    <ellipse cx="303" cy="169" rx="8.5" ry="12" fill="#102b51" stroke="none"/>
+    <g fill="white" stroke="none"><circle cx="210" cy="166" r="4"/><circle cx="299" cy="164" r="4"/><circle cx="218" cy="178" r="1.5"/><circle cx="307" cy="176" r="1.5"/></g>
+    <path d="M254 180q1 14-8 25 7 7 18 2" stroke="#bc6b4d" stroke-width="4"/>
+    <ellipse cx="192" cy="213" rx="13" ry="6" fill="#ee8a76" opacity=".8" stroke="none"/>
+    <ellipse cx="325" cy="207" rx="11" ry="6" fill="#ee8a76" opacity=".8" stroke="none"/>
+    <path d="M217 231c24 10 55 9 81-6-5 24-19 37-37 37-18 0-33-11-44-31z" fill="#713644" stroke-width="5"/>
+    <path d="M225 235c23 6 44 4 64-3l-5 10c-18 5-35 5-51 1z" fill="#fffdf7" stroke="none"/>
+    <path d="M247 257q14-10 28-2-13 10-28 2z" fill="#f58c8b" stroke="none"/>
+    <path d="M213 233q1-7 7-8m77-4q7 0 9 7" stroke="#bc6b4d" stroke-width="3.5"/>
+  </g>
+
+  <!-- Separate props and rounded hands preserve a readable silhouette. -->
+  <path d="M132 350c-25 1-40 17-47 42-5 17-9 41 2 54 11 15 39 17 60 10 14-4 26-17 27-32l-12-43z" fill="#2476df"/>
+  <path d="M94 425q24 24 57 6" stroke="#4398f1" stroke-width="6"/>
+  <path d="m98 397 34-15 21 27c-5 12-19 21-34 21z" fill="#fffdf7" stroke-width="5"/>
+  <g transform="translate(91 287) rotate(-19)">
+    <rect x="-13" y="13" width="26" height="124" rx="12" fill="#254b76" stroke-width="6"/>
+    <path d="M-6 27v96" stroke="#557da2" stroke-width="4"/>
+    <rect x="-29" y="-43" width="58" height="76" rx="29" fill="#82b9d6" stroke-width="6"/>
+    <path d="M-19-18h38m-43 13h48m-45 13h42M-9-30v49m18-49v49" stroke="#365f81" stroke-width="3"/>
+    <path d="M-20-23q3-10 11-12" stroke="#e1f5ff" stroke-width="5"/>
+    <rect x="-17" y="30" width="34" height="10" rx="4" fill="#ffc52e" stroke-width="4"/>
+  </g>
+  <path d="M83 350c-13-3-20 7-14 18l5 9c-8 8-4 19 5 22 0 12 8 21 22 22 20 2 39-11 40-29l-3-19c-2-9-10-10-15-3l-5 11-9-21c-4-7-17-11-26-10z" fill="#efac78" stroke-width="6"/>
+  <path d="m75 376 26 1m-21 22 28-4m10-14 5 11" stroke="#b86a4e" stroke-width="4"/>
+  <path d="M78 359q9-4 20 4" stroke="#ffcf9c" stroke-width="4"/>
+
+  <path d="M390 381c34 1 49 19 48 44-1 23-17 37-40 35l-27-12z" fill="#2476df"/>
+  <path d="m398 420 26 14-13 19-23-14z" fill="#fffdf7" stroke-width="5"/>
+  <g transform="rotate(-8 367 398)">
+    <rect x="299" y="347" width="139" height="110" rx="15" fill="#e9991b" stroke-width="6"/>
+    <rect x="299" y="340" width="139" height="108" rx="15" fill="#ffc52e" stroke-width="6"/>
+    <path d="M311 365v-7q0-6 6-6h71" stroke="#fff0a5" stroke-width="5"/>
+    <path d="M347 378c0-23 36-24 36-3 0 11-9 15-16 19-5 3-6 7-6 12" stroke="#102b51" stroke-width="10"/>
+    <circle cx="361" cy="423" r="6" fill="#102b51" stroke="none"/>
+  </g>
+  <path d="M420 381c5-7 14-5 20 2l13 16c12 15 9 27-4 39l-16 14c-9 8-19 6-26-2l-12-14c-7-8-2-17 6-16 4 0 7 4 11 9l6 5-13-22c-6-10 1-18 9-13l11 12-8-15c-3-6-2-10 3-15z" fill="#efac78" stroke-width="6"/>
+  <path d="m425 411 11 10m-18 13 10 8" stroke="#b86a4e" stroke-width="4"/>
+  <path d="m430 388 10 12" stroke="#ffcf9c" stroke-width="4"/>
+  <use href="#host-spark" transform="translate(417 193) rotate(12)"/>
+  <use href="#host-spark" transform="translate(443 160) scale(.55)"/>
+</svg>

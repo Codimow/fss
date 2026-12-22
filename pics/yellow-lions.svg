@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="#071f46">
+  <title>Yellow Lions — a golden lion with a crown-shaped mane</title>
+  <path d="M64 2L82 14L106 7L103 24L121 38L115 58L124 80L109 79L110 100L93 96L82 116L76 112L64 126L52 112L46 116L35 96L18 100L19 79L4 80L13 58L7 38L25 24L22 7L46 14Z"/>
+  <g id="mane">
+    <path fill="#f39212" d="M64 9L46 21L29 15L33 27L13 40L20 59L12 74L25 72L24 92L40 83L48 108L53 103L64 117Z"/>
+    <path fill="#ffca22" d="M64 9L46 21L29 15L36 34L28 30L13 40L20 59L12 74L35 61L24 92L42 75L64 104Z"/>
+    <path fill="#fff1a0" d="M64 9L46 21L29 15L39 29L47 30L64 17ZM13 40L21 53L19 42L32 33L28 30Z"/>
+    <path d="M20 41Q27 29 41 39L64 32V99L52 92L44 94L40 80L31 84L35 69L19 75L29 57Z"/>
+    <path fill="#ffb318" d="M26 42Q31 37 39 44L33 53Z"/>
+    <path fill="#ffe05b" d="M32 66L41 46L64 37V85L42 75L44 63Z"/>
+    <path fill="#ffbd14" d="M43 45L59 51L64 47V79L53 70L53 60L37 55Z"/>
+    <path d="M36 48L59 56L55 69L50 62Q39 62 36 48Z"/>
+    <path fill="#fff" d="M43 54L54 57Q47 61 43 54Z"/>
+    <path d="M42 71L50 65L64 69V94L49 88Z"/>
+    <path fill="#fff8d1" d="M46 73L52 66L64 72V77L56 82L49 80Z"/>
+  </g>
+  <use href="#mane" transform="translate(128) scale(-1 1)"/>
+  <path fill="#ffca22" d="M50 38L64 31L78 38L64 51Z"/>
+  <path d="M46 23L57 28L64 17L71 28L82 23L76 35L64 31L52 35ZM54 68L58 65H70L74 68L64 78Z"/>
+  <path fill="#fff8d1" d="M55 86L64 82L73 86L64 91Z"/>
+</svg>

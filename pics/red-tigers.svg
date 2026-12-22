@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="#071f46">
+  <title>Red Tigers — a crimson tiger with white cheek stripes</title>
+  <path d="M64 8L88 16Q104 1 118 11Q128 20 113 43L125 64L116 65L125 85L110 83L109 95L90 93L81 111L64 121L47 111L38 93L19 95L18 83L3 85L12 65L3 64L15 43Q0 20 10 11Q24 1 40 16Z"/>
+  <g id="stripes">
+    <path fill="#ed2734" d="M64 14L40 22Q20 7 14 16Q9 24 22 43L12 59L23 58L12 78L25 76L24 88L41 86L64 113Z"/>
+    <path fill="#ff735c" d="M14 16Q20 7 40 22L64 14V23L39 30Q23 11 14 22ZM12 59L22 43L32 34L27 46Z"/>
+    <path d="M19 21Q26 18 34 26L24 35Q18 28 19 21ZM37 19L48 19L54 36ZM18 40L42 46L16 33ZM12 56L32 58L18 49ZM38 67L17 73L20 64L32 59Z"/>
+    <path fill="#fff" d="M24 53L31 53L36 38L53 51L54 65L40 85L25 88L32 77L14 78L35 68Z"/>
+    <path fill="#ffbfa9" d="M25 88L40 76L42 86Z"/>
+    <path d="M29 42L57 53L53 66L46 62L47 74L34 62L37 62Q30 55 29 42Z"/>
+    <path fill="#ffcb29" d="M36 50L51 56Q40 61 36 50Z"/>
+    <path d="M17 77L42 66L30 66L29 61L45 64L46 72ZM35 31L49 37L55 45Z"/>
+    <path d="M33 80L47 67L64 72V113L45 101Z"/>
+    <path fill="#fff" d="M39 82L48 71L64 77V82L50 89L44 89ZM48 94L55 91L54 102Z"/>
+    <circle cx="48" cy="81" r="2"/>
+  </g>
+  <use href="#stripes" transform="translate(128) scale(-1 1)"/>
+  <path fill="#ed2734" d="M56 27H72L67 60L73 72H55L61 60Z"/>
+  <path d="M57 11H71L64 45ZM50 71L55 67H73L78 71L64 81Z"/>
+  <path fill="#ff735c" d="M58 71H70L64 74Z"/>
+  <path fill="#ed2734" d="M58 101Q64 95 70 101L64 108Z"/>
+</svg>
