@@ -28,13 +28,14 @@
       "kind": "standard",
       "short": "General",
       "rules": [
-        "Participants are asked general questions from different categories.",
-        "4 rounds. Only team captain can answer (can consult team members).",
-        "Transferable round: 10 marks awarded for correct answer, 5 marks for passed question.",
-        "No negative marks for wrong attempt.",
-        "Passed to audience if all teams fail.",
-        "Time limits: 1st team gets 30s, 2nd gets 15s, 3rd/4th get 10s.",
-        "Clockwise basis, followed by anti-clockwise, etc. Captain selects question 1 to 16."
+        "Participants are asked very general questions from the different events in this category.",
+        "There will be four rounds and only the team captain can answer. However, he or she can consult with his/her team members of his/her team.",
+        "It is a transferable round and 10 marks will be awarded for the correct answer and 5 marks for the pass question’s answer. There will be no negative mark for the wrong attempt.",
+        "In case all the teams failed to give correct answers, the question will be passed to the audience.",
+        "First team will get 30 seconds, the second 15 seconds, 3rd and 4th team will get 10 seconds to answer the questions.",
+        "This round will start on Clockwise Basis, followed by anticlockwise, and so on.",
+        "The Captain will select the question from numbers 1 to 16 as per their convenience.",
+        "In case of conflict, the decision of the judges will be the final decision."
       ],
       "scoring": {
         "correct": 10,
@@ -53,83 +54,83 @@
       "questions": [
         {
           "id": "g_1",
-          "question": "What is the total area of Bangladesh (in km2)?",
-          "answer": "147,570 km2"
+          "question": "Who scored the winning goal in the finals of FIFA World Cup 2026?",
+          "answer": "Ferran Torres"
         },
         {
           "id": "g_2",
-          "question": "Which is the country with the largest number of Islands?",
-          "answer": "Sweden"
+          "question": "Who is newly appointed prime minister of Israel?",
+          "answer": "Gadi Eisenkot"
         },
         {
           "id": "g_3",
-          "question": "How many elements are there in the periodic table?",
-          "answer": "118"
+          "question": "Which country topped the medal table at the Milano Cortina 2026 Winter Olympics?",
+          "answer": "Norway"
         },
         {
           "id": "g_4",
-          "question": "Which metal is liquid at room temperature besides mercury (just above 30°C)?",
-          "answer": "Gallium"
+          "question": "In which year A.D did Nepal Sambat calendar started?",
+          "answer": "879 A.D"
         },
         {
           "id": "g_5",
-          "question": "What is 8th March celebrated as (according to UN calendar)?",
-          "answer": "International Women’s Day"
+          "question": "Which space agency's Artemis II mission carried astronauts around the Moon in April 2026?",
+          "answer": "NASA"
         },
         {
           "id": "g_6",
-          "question": "A number is divided by 7 & the remainder is 5. What will be the remainder when the same number is divided by 21?",
-          "answer": "5"
+          "question": "Who built the Nyatapola Temple in Bhaktapur?",
+          "answer": "King Bhupatindra Malla"
         },
         {
           "id": "g_7",
-          "question": "What was the name of the world’s first artificial satellite?",
-          "answer": "Sputnik 1"
+          "question": "Which artist painted the Mona Lisa?",
+          "answer": "Leonardo Da Vinci"
         },
         {
           "id": "g_8",
-          "question": "Which search engine was originally called “Backrub”?",
-          "answer": "Google"
+          "question": "When did Sushila Karki become the prime minister of Interim Government after GenZ protest?",
+          "answer": "September 12, 2025 A.D"
         },
         {
           "id": "g_9",
-          "question": "What is the smallest picture element on the screen called?",
-          "answer": "Pixel"
+          "question": "Who is the current number one Lawn Tennis player in Men's Category?",
+          "answer": "Alexander Zverev"
         },
         {
           "id": "g_10",
-          "question": "Which Rapper is also known as “Slim Shady”?",
-          "answer": "Eminem"
+          "question": "What is the doctor of child called?",
+          "answer": "Pediatrician"
         },
         {
           "id": "g_11",
-          "question": "Which is the largest province of Nepal?",
-          "answer": "Karnali Province"
+          "question": "The teacher asked me could you tell me why you hadn't submitted the draft before I left yesterday? Change this sentence into indirect speech.",
+          "answer": "The teacher asked me if I could tell him/her why I had not submitted the draft before he/she had left the previous day / the day before."
         },
         {
           "id": "g_12",
-          "question": "Who opened Durbar School for the public?",
-          "answer": "Chandra Shansher"
+          "question": "Who is the author of the novel 'Sirisko Phool'?",
+          "answer": "Parijat"
         },
         {
           "id": "g_13",
-          "question": "Which fruits has seeds on the outer side?",
-          "answer": "Strawberry"
+          "question": "Which two countries are located on either side of the strait of Hormuz?",
+          "answer": "Oman and Iran"
         },
         {
           "id": "g_14",
-          "question": "What is the Full form of Wi-Fi in the IT field?",
-          "answer": "Wireless Fidelity"
+          "question": "What is the full form of GDP?",
+          "answer": "Gross Domestic Product"
         },
         {
           "id": "g_15",
-          "question": "What is the full form of CNN?",
-          "answer": "Cable News Network"
+          "question": "What is the discriminant of the quadratic equation ax2 + bx + c = 0?",
+          "answer": "b² – 4ac"
         },
         {
           "id": "g_16",
-          "question": "Which Nepali film has been awarded as the best film in 2081 B.S?",
-          "answer": "Shambala"
+          "question": "Which country has the highest number of UNESCO World Heritage Sites?",
+          "answer": "Italy"
         }
       ]
     },
@@ -139,11 +140,12 @@
       "kind": "mcq",
       "short": "Option",
       "rules": [
-        "One round only in this category.",
-        "Each team captain chooses a question number in turn (can consult team).",
-        "Non-transferable round. Passed questions cannot be asked to other teams.",
-        "10 marks awarded for right answer. No negative marking.",
-        "Time to answer: 30 seconds for all teams."
+        "There will be only one round in this category.",
+        "Each team captain will choose a question number in turn.",
+        "Only the team captain can answer. However, he /she can consult with his/her team members.",
+        "It is a non-transferable round. So, the passed questions cannot be asked to the other teams.",
+        "10 marks will be awarded for the right answer but there is no negative marking for the wrong attempt.",
+        "The time to answer the question in this round is only 30 seconds for all teams."
       ],
       "scoring": {
         "correct": 10,
@@ -158,46 +160,46 @@
       "questions": [
         {
           "id": "opt_1",
-          "question": "What are the colors in the Russian flag from top to bottom?",
-          "answer": "White, Blue, Red",
+          "question": "The 20th Asian Games (September–October 2026) were held in which country?",
+          "answer": "Japan",
           "options": [
-            "Red, White, Blue",
-            "Blue, White, Red",
-            "White, Blue, Red",
-            "Blue, Red, White"
+            "Japan",
+            "China",
+            "South Korea",
+            "Qatar"
           ]
         },
         {
           "id": "opt_2",
-          "question": "A poem or song that narrates a story in short stanzas is called ………..",
-          "answer": "Ballad",
+          "question": "Which type of lens is used to correct myopia?",
+          "answer": "Concave Lens",
           "options": [
-            "Ballad",
-            "Sonnet",
-            "Ode",
-            "Elegy"
+            "Cylindrical Lens",
+            "Convex Lens",
+            "Concave Lens",
+            "Bifocal Lens"
           ]
         },
         {
           "id": "opt_3",
-          "question": "Which among the following is NOT a pure substance?",
-          "answer": "Stainless steel",
+          "question": "Banking and transport belong to which sector of the economy?",
+          "answer": "Tertiary",
           "options": [
-            "Iron",
-            "Sucrose",
-            "Stainless steel",
-            "Silicon dioxide"
+            "Public",
+            "Primary",
+            "Tertiary",
+            "Secondary"
           ]
         },
         {
           "id": "opt_4",
-          "question": "How many seconds have passed between 8:09 PM and 9:26PM?",
-          "answer": "4620",
+          "question": "Who became the Prime Minister of Bangladesh after the February 2026 election?",
+          "answer": "Tarique Rahman",
           "options": [
-            "4720",
-            "4620",
-            "4600",
-            "4520"
+            "Sheikh Hasina",
+            "Tarique Rahman",
+            "Muhammad Yunus",
+            "Khaleda Zia"
           ]
         }
       ]
@@ -208,14 +210,13 @@
       "kind": "buzzer",
       "short": "Buzzer",
       "rules": [
-        "5 questions in total.",
-        "First team to signal buzzer answers within 30 seconds after moderator acknowledgment.",
-        "Failure to answer costs 10 marks penalty.",
-        "Answering without buzzer/light signal costs 10 marks penalty.",
-        "20 marks awarded for correct answer.",
-        "Non-transferable round.",
-        "If 2 teams signal at exact same time, paper answer submission is required.",
-        "Time limit: 30 seconds to press bell/light."
+        "There will be five questions in Buzzer Round.",
+        "The first team to signal the buzzer will answer the question in five seconds after being acknowledged by the moderator. Failure to answer will cost 10 marks for the same team.",
+        "Answer that any team gives without the signal of a buzzer or light will cost 10 marks for that team.",
+        "20 marks will be awarded for each correct answer.",
+        "It is a non-transferable round. So the questions that are not answered correctly by the teams will not be passed to other teams.",
+        "If two teams signal the buzzer at the same time, they are asked to submit the answer in the paper and are judged accordingly.",
+        "Each team has to press the bell or light to answer the questions within 30 seconds."
       ],
       "scoring": {
         "correct": 20,
@@ -232,28 +233,28 @@
       "questions": [
         {
           "id": "buz_1",
-          "question": "What does L.B.W means in Cricket?",
-          "answer": "Leg Before Wicket"
+          "question": "Which programming language, created by Brendan Eich in just 10 days in 1995, powers interactive web pages alongside HTML and CSS?",
+          "answer": "JavaScript"
         },
         {
           "id": "buz_2",
-          "question": "Name the instrument used to detect electric current in a circuit?",
-          "answer": "Galvanometer"
+          "question": "Which Nepali Sherpa climbed Mount Everest for a record 32nd time in May 2026?",
+          "answer": "Kami Rita Sherpa"
         },
         {
           "id": "buz_3",
-          "question": "In which day the night and day are equal?",
-          "answer": "20th March and 23rd September"
+          "question": "Which is the longest river in Europe?",
+          "answer": "Volga"
         },
         {
           "id": "buz_4",
-          "question": "When was UNO established?",
-          "answer": "24th October 1945"
+          "question": "What is the SI unit of electrical resistance?",
+          "answer": "Ohm"
         },
         {
           "id": "buz_5",
-          "question": "A taxi charges Rs 40 for first 2 km & Rs 8 per km afterwards. A ride cost Rs 136. What distance was travelled?",
-          "answer": "14 km"
+          "question": "Against which team did Nepal lose by only four runs in its T20 World Cup 2026 opener?",
+          "answer": "England"
         }
       ]
     },
@@ -263,9 +264,11 @@
       "kind": "individual",
       "short": "Individual",
       "rules": [
-        "Each team member is individually asked a question by the quiz master.",
-        "10 marks awarded for correct answer. No negative marks.",
-        "Non-transferable between teams, but passed questions go to the audience."
+        "A question will be chosen by each member in turn from the given set of questions. The answer should be given within 30 seconds.",
+        "The team members are not allowed to consult with each other. In case of support from other members, 5 marks will be deducted from the total.",
+        "Each member of the team will individually be asked the question by the quiz master.",
+        "Each correct answer will be awarded 10 marks. The wrong attempt will not cost any marks.",
+        "It is a non-transferrable round. However, the passed questions will be asked to the audience."
       ],
       "scoring": {
         "correct": 10,
@@ -280,63 +283,63 @@
       "questions": [
         {
           "id": "ind_1",
-          "question": "What is the Sun primarily composed of?",
-          "answer": "Hydrogen and Helium"
+          "question": "Who won the Golden Ball (best player) award at the FIFA World Cup 2026?",
+          "answer": "Rodri"
         },
         {
           "id": "ind_2",
-          "question": "Who is the writer of the famous novel “Karnali Blues”?",
-          "answer": "Buddhi Sagar"
+          "question": "What is the second perfect number?",
+          "answer": "28"
         },
         {
           "id": "ind_3",
-          "question": "Which is the oldest Hydropower project of Nepal?",
-          "answer": "Pharping, 1968 BS"
+          "question": "Who created Python Programming Language?",
+          "answer": "Guido Van Rossum"
         },
         {
           "id": "ind_4",
-          "question": "How many bones are there in our face?",
-          "answer": "14"
+          "question": "On which date did the total solar eclipse crossing Greenland, Iceland and Spain occur in 2026?",
+          "answer": "12 August 2026"
         },
         {
           "id": "ind_5",
-          "question": "Who was the leader of Germany during world war II?",
-          "answer": "Adolf Hitler"
+          "question": "Who is the current Minister of Law, Justice and Parliamentary Affairs of Nepal?",
+          "answer": "Sobita Gautam"
         },
         {
           "id": "ind_6",
-          "question": "Which country assumes 20 days for a month and 18 months for a year?",
-          "answer": "Mexico"
+          "question": "Which organelle is the site of protein synthesis?",
+          "answer": "Ribosome"
         },
         {
           "id": "ind_7",
-          "question": "What is the full form of ANFA?",
-          "answer": "All Nepal Football Association"
+          "question": "Which straits separate Europe from Africa?",
+          "answer": "The Strait of Gibraltar"
         },
         {
           "id": "ind_8",
-          "question": "What is the noun form of decide?",
-          "answer": "Decision"
+          "question": "Which city will host the 2030 Asian Games?",
+          "answer": "Doha"
         },
         {
           "id": "ind_9",
-          "question": "Which country has hosted SAARC summit only once?",
-          "answer": "Bhutan"
+          "question": "Who was the pilot of the Artemis II mission?",
+          "answer": "Victor Glover"
         },
         {
           "id": "ind_10",
-          "question": "Which is the largest city in terms of population according to latest UNO report called World Urbanization prospects – 2025?",
-          "answer": "Jakarta"
+          "question": "Which country topped the medal table at the Asian Games 2026?",
+          "answer": "China"
         },
         {
           "id": "ind_11",
-          "question": "Who is the current Chief Executive Officer of NVIDIA?",
-          "answer": "Jensen Huang"
+          "question": "Who is the Minister of Education of Nepal?",
+          "answer": "Sasmit Pokharel"
         },
         {
           "id": "ind_12",
-          "question": "What does Spam stand for in computer technology?",
-          "answer": "Something Posing As Mail"
+          "question": "Which phenomenon occurs when the Moon passes between Earth and the Sun?",
+          "answer": "A solar eclipse"
         }
       ]
     },
@@ -346,12 +349,14 @@
       "kind": "riddle",
       "short": "Riddle",
       "rules": [
-        "Two rounds in this category.",
-        "Captain chooses question number in turn (can consult team).",
-        "Non-transferable round.",
-        "10 marks awarded for correct answer. No negative marking.",
-        "Time limit: 30 seconds for all teams.",
-        "Clockwise basis, followed by anti-clockwise."
+        "There will be Two rounds in this category.",
+        "Each team captain will choose a question number in turn.",
+        "Only the team captain can answer. However, he /she can consult with his/her team members.",
+        "It is a non-transferable round. So, the passed questions cannot be asked to the other teams.",
+        "10 marks will be awarded for the right answer but there is no negative marking for the wrong attempt.",
+        "The time to answer the question in this round is only 30 seconds for all teams.",
+        "This round will start on Clockwise Basis, followed by anticlockwise, and so on.",
+        "In case of conflict, the decision of the judges will be the final decision."
       ],
       "scoring": {
         "correct": 10,
@@ -366,43 +371,43 @@
       "questions": [
         {
           "id": "rid_1",
-          "question": "I have no life but I can die. What am I?",
-          "answer": "Battery"
+          "question": "I have keys but no locks, space but no room, and you can enter but not go outside. What am I?",
+          "answer": "A keyboard"
         },
         {
           "id": "rid_2",
-          "question": "I am a bird. I am a fruit and I am a person. What am I?",
-          "answer": "Kiwi"
+          "question": "What I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?",
+          "answer": "An echo"
         },
         {
           "id": "rid_3",
-          "question": "I am not a blanket, yet I cover the ground, a crystal from heaven that does not make a sound. What am I?",
-          "answer": "Snowflake"
+          "question": "I have cities, but no houses. I have mountains, but no trees. I have water, but no fish. What am I?",
+          "answer": "A map"
         },
         {
           "id": "rid_4",
-          "question": "How do you spell COW in thirteen letters?",
-          "answer": "SEE O DOUBLE YOU"
+          "question": "A is the brother of B. B is the brother of C. C is the father of D. So how is D related to A?",
+          "answer": "D is the nephew/niece of A."
         },
         {
           "id": "rid_5",
-          "question": "I am easy to lift, but hard to throw. What am I?",
-          "answer": "A Feather"
+          "question": "What can travel around the world while staying in one corner?",
+          "answer": "A stamp"
         },
         {
           "id": "rid_6",
-          "question": "There’s a one-story house in which everything is yellow. Yellow walls, yellow doors, yellow furniture. What color are the stairs?",
-          "answer": "There aren’t any—it’s a one-story house"
+          "question": "What are the next three letters in this combination? OTTFFSS",
+          "answer": "E N T."
         },
         {
           "id": "rid_7",
-          "question": "What begins with an “e” and only contains one letter?",
-          "answer": "An envelope"
+          "question": "I have hands but cannot clap. What am I?",
+          "answer": "A clock"
         },
         {
           "id": "rid_8",
-          "question": "I am an odd number. Take away a letter and I become even. What number am I?",
-          "answer": "Seven"
+          "question": "What comes once in a minute, twice in a moment, but never in a thousand years?",
+          "answer": "The letter M"
         }
       ]
     },
@@ -412,12 +417,13 @@
       "kind": "special",
       "short": "NPL",
       "rules": [
-        "Questions related to NPL.",
-        "Two rounds. Captain answers (can consult team).",
-        "Transferable round: 10 marks for correct, 5 marks for passed answer. No negative marks.",
-        "Passed to audience if missed by all teams.",
-        "Time limits: 1st team 30s, next team 10s.",
-        "Anti-clockwise basis, followed by clockwise."
+        "Participants are asked questions Related to the NPL",
+        "There will be two rounds and only the team captain can give an answer. However, he or she can consult with his/her team members of his/her team.",
+        "It is a transferable round and 10 marks will be awarded for the correct answer and 5 marks for the passed question’s answer. There will be no negative mark for the wrong attempt.",
+        "The question will only be passed to the next teams and if failed to give the correct answer, the question will be passed to the audience.",
+        "First team will get 30 seconds, the next team will get 10 seconds to answer the questions.",
+        "This round will start on Anticlockwise Basis, followed by clockwise, and so on.",
+        "In case of conflict, the decision of the judges will be the final decision."
       ],
       "scoring": {
         "correct": 10,
@@ -434,43 +440,43 @@
       "questions": [
         {
           "id": "npl_1",
-          "question": "Which company is the title sponsor of the Nepal Premier League (NPL) 2025?",
-          "answer": "Siddhartha Bank"
+          "question": "Which team won the first Nepal Premier League title in 2024?",
+          "answer": "Janakpur Bolts"
         },
         {
           "id": "npl_2",
-          "question": "In which year was the Nepal Premier League (NPL) first launched?",
-          "answer": "2014 AD"
+          "question": "Who holds the record for most runs across NPL seasons?",
+          "answer": "Ravi Bopara: 761 runs"
         },
         {
           "id": "npl_3",
-          "question": "Which Nepali bowler achieved the best bowling figures of 6 wickets for 25 runs?",
-          "answer": "Shahab Alam"
+          "question": "Which team was the runner-up in both the 2024 and 2025 NPL finals?",
+          "answer": "Sudurpaschim Royals"
         },
         {
           "id": "npl_4",
-          "question": "Which player was named “Player of the tournament in 2024 NPL?",
-          "answer": "Saif Zaib (Sudurpaschim Royals)"
+          "question": "In NPL Season 3 (2026) how many matches were there in which a team scored below 100 in first innings?",
+          "answer": "Four"
         },
         {
           "id": "npl_5",
-          "question": "How many matches were played in NPL season 2025?",
-          "answer": "32 matches"
+          "question": "Who hit the NPL's fastest century in 2025?",
+          "answer": "Mark Watt"
         },
         {
           "id": "npl_6",
-          "question": "Name any one name of foreign player from Janakpur Bolts?",
-          "answer": "Wayne Parnell, Lahiru Milantha, Imran Tahir, Jan Nicol Loftie-Eaton"
+          "question": "Which bank has been the title sponsor since inception, and until when?",
+          "answer": "Siddhartha Bank, until 2029"
         },
         {
           "id": "npl_7",
-          "question": "Which two teams played NPL finals 2024?",
-          "answer": "Sudur Paschim Royals and Janakpur Bolts"
+          "question": "Which international body gave official T20 status to NPL matches from the 2026 edition?",
+          "answer": "ICC"
         },
         {
           "id": "npl_8",
-          "question": "Who has hit most sixes in NPL (career)?",
-          "answer": "James Neesham"
+          "question": "Which team won the opening match of NPL 2026 against Sudurpaschim Royals?",
+          "answer": "Lumbini Lions"
         }
       ]
     },
@@ -480,11 +486,13 @@
       "kind": "pictures",
       "short": "4 Pics",
       "rules": [
-        "Each question displays 4 combined pictures visually connected to 1 word.",
-        "Participants identify the connecting word.",
-        "Captain answers (can consult team). Non-transferable round.",
-        "10 marks for correct answer. No negative marking.",
-        "Time limit: 30 seconds."
+        "Each question will display 4 combined pictures that are visually connected to a single word.",
+        "Participants must identify the one word that links all four images.",
+        "Only the team captain can answer. However, he /she can consult with his/her team members.",
+        "It is a non-transferable round. So, the passed questions cannot be asked to the other teams.",
+        "10 marks will be awarded for the right answer but there is no negative marking for the wrong attempt.",
+        "The time to answer the question in this round is only 30 seconds for all teams.",
+        "In case of conflict, the decision of the judges will be the final decision."
       ],
       "scoring": {
         "correct": 10,
@@ -500,50 +508,50 @@
         {
           "id": "pic_1",
           "question": "What single word connects all these pictures?",
-          "answer": "Vacation",
-          "image": "/pics/vacation.png"
+          "answer": "Bank",
+          "image": "/pics/bank.png"
         },
         {
           "id": "pic_2",
           "question": "What single word connects all these pictures?",
-          "answer": "Crumbs",
-          "image": "/pics/crumbs.png"
+          "answer": "Crown",
+          "image": "/pics/crown.png"
         },
         {
           "id": "pic_3",
           "question": "What single word connects all these pictures?",
-          "answer": "Hedge",
-          "image": "/pics/hedge.png"
+          "answer": "Spring",
+          "image": "/pics/spring.png"
         },
         {
           "id": "pic_4",
           "question": "What single word connects all these pictures?",
-          "answer": "Giant",
-          "image": "/pics/giant.png"
+          "answer": "Pitch",
+          "image": "/pics/pitch.png"
         },
         {
           "id": "pic_5",
           "question": "What single word connects all these pictures?",
-          "answer": "Energy",
-          "image": "/pics/energy.png"
+          "answer": "Key",
+          "image": "/pics/key.png"
         },
         {
           "id": "pic_6",
           "question": "What single word connects all these pictures?",
-          "answer": "Senses",
-          "image": "/pics/senses.png"
+          "answer": "Cup",
+          "image": "/pics/cup.png"
         },
         {
           "id": "pic_7",
           "question": "What single word connects all these pictures?",
-          "answer": "Cord",
-          "image": "/pics/cord.png"
+          "answer": "Moon",
+          "image": "/pics/moon.png"
         },
         {
           "id": "pic_8",
           "question": "What single word connects all these pictures?",
-          "answer": "Pour",
-          "image": "/pics/pour.png"
+          "answer": "Light",
+          "image": "/pics/light.png"
         }
       ]
     },
@@ -553,10 +561,11 @@
       "kind": "mixed",
       "short": "Mixed Bag",
       "rules": [
-        "Selection round: teams select category of choice in turn (History, Sports, Science & Tech, Maths, Current Affairs, Movie/Music).",
-        "4 questions asked per team from selected category.",
-        "30 seconds per question. 10 marks per correct answer.",
-        "Non-transferable (passed to audience if missed)."
+        "It is a selection round and each team will be asked to select the category of their choice in turn.",
+        "Four questions will be asked to a team from the category selected.",
+        "Only the team captain’s answer will be valid.",
+        "30 seconds will be given for each question and each correct answer will be awarded 10 marks.",
+        "No negative marking is done and it is a non-transferable round. In case the team fails to answer, the question will be passed to the Audience"
       ],
       "scoring": {
         "correct": 10,
@@ -571,146 +580,146 @@
       "questions": [
         {
           "id": "mix_1",
-          "question": "Which is the date the Government of Nepal banned 26 social networks?",
-          "answer": "19th bhadra 2082 BS",
+          "question": "How old was Queen Elizabeth II when she became the queen of England?",
+          "answer": "25",
           "category": "History"
         },
         {
           "id": "mix_2",
-          "question": "Which ancient civilization built the pyramids?",
-          "answer": "Egyptians",
+          "question": "What year was Facebook created?",
+          "answer": "2004 AD",
           "category": "History"
         },
         {
           "id": "mix_3",
-          "question": "Which is the smallest state of USA?",
-          "answer": "Rhode Island",
+          "question": "Where is the Pyramid of the Sun located?",
+          "answer": "Teotihuacán, Mexico",
           "category": "History"
         },
         {
           "id": "mix_4",
-          "question": "Who started Nepal Sambat?",
-          "answer": "Sankhadhar Sakhwa",
+          "question": "In which year was the Treaty of Sugauli signed?",
+          "answer": "1816 AD",
           "category": "History"
         },
         {
           "id": "mix_5",
-          "question": "Headquarter of the international Olympic committee are located in which country?",
-          "answer": "Switzerland",
+          "question": "Which club won the 2025/26 UEFA Champions League season?",
+          "answer": "Paris Saint-Germain",
           "category": "Sports"
         },
         {
           "id": "mix_6",
-          "question": "Which was the first country to win the final in the cricket World Cup on home soil?",
-          "answer": "India",
+          "question": "Who captained Nepal in the ICC Men's T20 World Cup 2026?",
+          "answer": "Rohit Paudel",
           "category": "Sports"
         },
         {
           "id": "mix_7",
-          "question": "In which sport did Palesha Goverdhan win her bronze medal at the Paris 2024 Paralympics?",
-          "answer": "Taekwondo",
+          "question": "In which year were the first modern Olympic Games held?",
+          "answer": "1896",
           "category": "Sports"
         },
         {
           "id": "mix_8",
-          "question": "Which club won Bundesliga 2024/25 season?",
-          "answer": "Bayern Munich",
+          "question": "Which tennis tournament is played on a grass court?",
+          "answer": "Wimbledon",
           "category": "Sports"
         },
         {
           "id": "mix_9",
-          "question": "Which organ in the human body produces insulin?",
-          "answer": "Pancreas",
+          "question": "Toothpaste often contains which chemical to prevent cavities?",
+          "answer": "Fluoride",
           "category": "Science & Technology"
         },
         {
           "id": "mix_10",
-          "question": "Which organization has launched an AI model for weather prediction called GenLast?",
-          "answer": "Google",
+          "question": "What is the escape velocity of an object from Earth's surface approximately?",
+          "answer": "11.2 km/s",
           "category": "Science & Technology"
         },
         {
           "id": "mix_11",
-          "question": "What is the process by which caterpillars turn into butterflies called?",
-          "answer": "Metamorphosis",
+          "question": "What does GPU stand for?",
+          "answer": "Graphics Processing Unit",
           "category": "Science & Technology"
         },
         {
           "id": "mix_12",
-          "question": "What is the speed of light in terms of miles per second?",
-          "answer": "186000 miles per second",
+          "question": "What kind of radiation does night-vision technology detect?",
+          "answer": "Infrared",
           "category": "Science & Technology"
         },
         {
           "id": "mix_13",
-          "question": "A clock strikes once at 1 o’clock, twice at 2 o’clock, thrice at 3 o’clock, and so on. How many times will it strike in 24 hours?",
-          "answer": "156",
+          "question": "There are 10 members in a group. If each member shakes hands once with every other member, how many handshakes take place?",
+          "answer": "45",
           "category": "Maths"
         },
         {
           "id": "mix_14",
-          "question": "100 students attend the farewell function of a college. If each student shakes the hand of every other student, how many handshakes are there?",
-          "answer": "4950",
+          "question": "What is the sum of the first five prime numbers?",
+          "answer": "28",
           "category": "Maths"
         },
         {
           "id": "mix_15",
-          "question": "The sum of all the edges of a cube is equal to 48 inch. What is the volume of the cube?",
-          "answer": "64 cubic inches",
+          "question": "A clock loses 10 minutes every actual hour. It is set correctly at 8:00 am. What time will it display when the actual time is 2:00 pm?",
+          "answer": "1:00 pm",
           "category": "Maths"
         },
         {
           "id": "mix_16",
-          "question": "A 15% decrease is followed by a 15 % increase, what is the net % change?",
-          "answer": "2.25 % decrease",
+          "question": "How many diagonals does a decagon have?",
+          "answer": "35",
           "category": "Maths"
         },
         {
           "id": "mix_17",
-          "question": "Who won Nobel Peace Prize for year 2025?",
-          "answer": "Maria Corina Machado",
+          "question": "On which date was the House of Representatives election of Nepal held in 2026?",
+          "answer": "5 March 2026",
           "category": "Current Affairs"
         },
         {
           "id": "mix_18",
-          "question": "Who is the present Minister of Urban Development?",
-          "answer": "Kul Man Singh Ghising",
+          "question": "What was the theme of the sixth Nepal Infrastructure Summit held in Kathmandu in December 2026?",
+          "answer": "\"Building for a Resilient Future.\"",
           "category": "Current Affairs"
         },
         {
           "id": "mix_19",
-          "question": "Who is the winner of Miss Nepal 2025?",
-          "answer": "Luna Luitel",
+          "question": "Who won the Nobel Peace Prize for the year 2026?",
+          "answer": "Navanethem Pillay",
           "category": "Current Affairs"
         },
         {
           "id": "mix_20",
-          "question": "On which date Gen Z rebellion in Nepal officially start?",
-          "answer": "8th September, 2025",
+          "question": "To what amount (in US dollars) was the Everest climbing permit fee for foreigners raised in 2025?",
+          "answer": "US$ 15,000",
           "category": "Current Affairs"
         },
         {
           "id": "mix_21",
-          "question": "Who was the lead actress in the Nepali movie Anjila?",
-          "answer": "Anjila Tumbapo Subba",
+          "question": "Who is the singer of the song \"Jaha Chan Bhuddha ko Aakha\"?",
+          "answer": "Bhakta Raj Acharya",
           "category": "Movie/Music"
         },
         {
           "id": "mix_22",
-          "question": "Who is the lead vocalist of The Edge Band?",
-          "answer": "Jeewan Gurung",
+          "question": "Who directed the Nepali movie 'Purna Bahadur ko Sarangi'?",
+          "answer": "Saroj Poudel",
           "category": "Movie/Music"
         },
         {
           "id": "mix_23",
-          "question": "What is considered the World’s oldest musical instrument?",
-          "answer": "The Flute",
+          "question": "Who composed the music of Nepal's national anthem 'Sayaun Thunga Phulka'?",
+          "answer": "Ambar Gurung",
           "category": "Movie/Music"
         },
         {
           "id": "mix_24",
-          "question": "Which was the first Nepali movie to be uploaded on the Internet?",
-          "answer": "Kagbeni",
+          "question": "Which film won Best Picture at the 98th Academy Awards (2026)?",
+          "answer": "One Battle After Another",
           "category": "Movie/Music"
         }
       ]
@@ -721,11 +730,11 @@
       "kind": "gambling",
       "short": "Gambling",
       "rules": [
-        "One question asked to each group from selected category tier: Gold, Diamond, Platinum (low to high stakes).",
-        "Gold: +10 marks, -5 penalty for wrong answer.",
-        "Diamond: +20 marks, -10 penalty for wrong answer.",
-        "Platinum: +30 marks, -15 penalty for wrong answer.",
-        "Half of full marks reduced for wrong answer. Non-transferable. 30s time limit."
+        "Only one question will be asked to each group in this round from the selected category.",
+        "Each team will select the question of their choice from the Platinum, Diamond, and Gold Round.",
+        "The correct answer of Platinum, Diamond, and Gold will be awarded 30, 20 and 10 respectively.",
+        "Half of the full mark is reduced for each wrong answer and it is a nontransferable round.",
+        "The time to answer the question is 30 seconds for all teams."
       ],
       "scoring": {
         "correct": 30,
@@ -741,96 +750,96 @@
       "questions": [
         {
           "id": "gamb_1",
-          "question": "What is the longest bone in human body?",
-          "answer": "Femur",
+          "question": "Who introduced the quantum theory in 1900?",
+          "answer": "Max Planck",
           "tier": "Platinum",
           "marks": 30,
           "penalty": 15
         },
         {
           "id": "gamb_2",
-          "question": "During the launch of which advertising-supported webmail service, many people thought it was an April fool’s day prank?",
-          "answer": "Gmail",
+          "question": "In which year did the Berlin Wall fall?",
+          "answer": "1989",
           "tier": "Platinum",
           "marks": 30,
           "penalty": 15
         },
         {
           "id": "gamb_3",
-          "question": "In which year did Nepal become a federal democratic Republic?",
-          "answer": "2008 AD",
+          "question": "The 12 August 2026 total solar eclipse was the first one visible from mainland Europe since which year?",
+          "answer": "1999",
           "tier": "Platinum",
           "marks": 30,
           "penalty": 15
         },
         {
           "id": "gamb_4",
-          "question": "Who discovered Neutron?",
-          "answer": "James Chadwick",
+          "question": "Who was the commander of the Artemis II mission?",
+          "answer": "Reid Wiseman",
           "tier": "Platinum",
           "marks": 30,
           "penalty": 15
         },
         {
           "id": "gamb_5",
-          "question": "Who is known as the father of modern chemistry?",
-          "answer": "Antoine-Laurent Lavoisier",
+          "question": "How many gold medals did Norway win at the Milano Cortina 2026 Winter Olympics?",
+          "answer": "18",
           "tier": "Diamond",
           "marks": 20,
           "penalty": 10
         },
         {
           "id": "gamb_6",
-          "question": "What is the scientific name of humans?",
-          "answer": "Homo sapiens",
+          "question": "In which ocean did the Artemis II capsule splash down in April 2026?",
+          "answer": "Pacific Ocean",
           "tier": "Diamond",
           "marks": 20,
           "penalty": 10
         },
         {
           "id": "gamb_7",
-          "question": "Which is the youngest republican country in the world?",
-          "answer": "Barbados",
+          "question": "Which element has the symbol Sb?",
+          "answer": "Antimony",
           "tier": "Diamond",
           "marks": 20,
           "penalty": 10
         },
         {
           "id": "gamb_8",
-          "question": "What is the value of PI for 6 decimal places?",
-          "answer": "3.141593",
+          "question": "Budapest, the venue of the 2026 Champions League final, is the capital of which country?",
+          "answer": "Hungary",
           "tier": "Diamond",
           "marks": 20,
           "penalty": 10
         },
         {
           "id": "gamb_9",
-          "question": "Which planet is known as Morning Star?",
-          "answer": "Venus",
+          "question": "Which is the third highest mountain in the world?",
+          "answer": "Kanchenjunga",
           "tier": "Gold",
           "marks": 10,
           "penalty": 5
         },
         {
           "id": "gamb_10",
-          "question": "Who proposed the theory of relativity?",
-          "answer": "Albert Einstein",
+          "question": "Which gas is the most abundant in the Earth's atmosphere?",
+          "answer": "Nitrogen",
           "tier": "Gold",
           "marks": 10,
           "penalty": 5
         },
         {
           "id": "gamb_11",
-          "question": "Which blood group is known as Universal donor?",
-          "answer": "O-ve",
+          "question": "Who discovered penicillin?",
+          "answer": "Alexander Fleming",
           "tier": "Gold",
           "marks": 10,
           "penalty": 5
         },
         {
           "id": "gamb_12",
-          "question": "Who is the current Education Minister of Nepal?",
-          "answer": "Mahabir Pun",
+          "question": "What is the freezing point of water in degree Fahrenheit?",
+          "answer": "32° F",
           "tier": "Gold",
           "marks": 10,
           "penalty": 5
@@ -843,10 +852,11 @@
       "kind": "media",
       "short": "Sight & Sound",
       "rules": [
-        "Selection round (numbers 1 to 4). Sound Round & Sight Round questions.",
-        "Captain answers. Transferable round (10 marks correct).",
-        "Time limits: 1st team 30s, 2nd team 15s, 3rd/4th team 10s.",
-        "Passed to audience if missed by all teams."
+        "It is a selection round and each team will be asked to select the number of their choice in turn from 1 to 4.",
+        "One question is asked to a team in this category and only the team captain’s answer will be valid.",
+        "30 seconds will be given for the first team, 15 seconds for the second team, and 10 seconds for 3rd and 4th team to answer the questions.",
+        "Each correct answer will be awarded 10 marks. The wrong attempt will not cost any marks. It is a transferable round.",
+        "In case the team fails to answer, the question will be passed to the audience."
       ],
       "scoring": {
         "correct": 10,
@@ -865,51 +875,59 @@
       "questions": [
         {
           "id": "ss_1",
-          "question": "Who is the composer of the song 'Kurauni...'?",
-          "answer": "Kali Prasad Baskota",
-          "media": "sound"
+          "question": "Recognize the voice……",
+          "answer": "Barack Obama",
+          "media": "sound",
+          "clip": "/sounds/ss1.mp3"
         },
         {
           "id": "ss_2",
-          "question": "Recognize the voice...",
-          "answer": "Sushila Karki",
-          "media": "sound"
+          "question": "Identify the musical instrument whose sound is played",
+          "answer": "Saxophone",
+          "media": "sound",
+          "clip": "/sounds/ss2.mp3"
         },
         {
           "id": "ss_3",
-          "question": "Who is the singer of this song 'Gajaluti Thula Thula Aakha...'?",
-          "answer": "Gulam Ali",
-          "media": "sound"
+          "question": "Recognize the voice……",
+          "answer": "Rabindra Dhant",
+          "media": "sound",
+          "clip": "/sounds/ss3.mp3"
         },
         {
           "id": "ss_4",
-          "question": "Recognize the voice...",
-          "answer": "Ousmane Dembele",
-          "media": "sound"
+          "question": "Identify the singer of the song played……",
+          "answer": "Nabin K Bhattarai",
+          "media": "sound",
+          "clip": "/sounds/ss4.mp3"
         },
         {
           "id": "ss_5",
-          "question": "Identify the person Sadguru",
-          "answer": "Jagadish Vasudev",
-          "media": "sight"
+          "question": "Identify the person shown in the video",
+          "answer": "Luka Doncic",
+          "media": "sight",
+          "clip": "/sounds/ss5.mp4"
         },
         {
           "id": "ss_6",
-          "question": "Identify the person shown on the video",
-          "answer": "Bijay Baral",
-          "media": "sight"
+          "question": "Name the living goddess Kumari shown in the video",
+          "answer": "Aryatara Shakya",
+          "media": "sight",
+          "clip": "/sounds/ss6.mp4"
         },
         {
           "id": "ss_7",
-          "question": "Identify the number one lawn tennis player",
-          "answer": "Carlos Alcaraz",
-          "media": "sight"
+          "question": "Identify the famous Tower shown in the video",
+          "answer": "The Leaning Tower of Pisa",
+          "media": "sight",
+          "clip": "/sounds/ss7.mp4"
         },
         {
           "id": "ss_8",
-          "question": "Identify the famous temple shown in the video",
-          "answer": "Dakshinkali Temple",
-          "media": "sight"
+          "question": "Identify the stadium shown in the photo, venue of the 2026 FIFA World Cup final",
+          "answer": "MetLife Stadium",
+          "media": "sight",
+          "clip": "/sounds/ss8.mp4"
         }
       ]
     },
@@ -919,10 +937,11 @@
       "kind": "rapid",
       "short": "Rapid Fire",
       "rules": [
-        "Each team chooses one set. 10 questions are asked from that set within 60 seconds.",
-        "All team members may answer.",
-        "10 marks per correct answer. No negative marking.",
-        "Non-transferable — missed questions are not passed to other teams or the audience."
+        "A set of questions will be asked to choose to each team in turn and 10 questions will be asked from the given set. The answer should be given within 60 seconds.",
+        "The team members are also allowed to answer if they know.",
+        "Each correct answer will be awarded 10 marks. Wrong attempt will not cost any marks.",
+        "The passed questions will not be asked to the other team and to the audience.",
+        "New questions will not be asked until the answer is correct or passed"
       ],
       "scoring": {
         "correct": 10,
@@ -941,43 +960,43 @@
           "name": "Set A",
           "questions": [
             [
-              "What was the old name of the country Iraq?",
-              "Mesopotamia"
+              "What was the old name of the country Sri Lanka?",
+              "Ceylon"
             ],
             [
-              "What is the chemical symbol for Iron?",
-              "Fe"
+              "What is the chemical symbol for Potassium?",
+              "K"
             ],
             [
-              "What city is the Statue of Liberty in?",
-              "New York"
+              "In which country is the Colosseum located?",
+              "Italy"
             ],
             [
-              "What is the valency of hydrogen?",
-              "One"
+              "What is the valency of carbon?",
+              "Four"
             ],
             [
-              "What is 1024 MB equal to?",
-              "1 GB (Gigabyte)"
+              "What is 4096 MB equal to?",
+              "4 GB"
             ],
             [
-              "Spell the word: pneumonia",
-              "pneumonia"
+              "Spell the word: bureaucracy",
+              "bureaucracy"
             ],
             [
-              "Who is the director of the Nepali movie Paran?",
-              "Dipak Acharya"
+              "Who is the director of the Nepali movie \"Paran\"?",
+              "Deepak Prasad Acharya"
             ],
             [
-              "How many districts are there in Koshi Province of Nepal?",
-              "14"
+              "How many districts are there in Bagmati Province of Nepal?",
+              "13"
             ],
             [
-              "What is the study of heavenly bodies called?",
-              "Astronomy"
+              "What is the study of birds called?",
+              "Ornithology"
             ],
             [
-              "Which country won the FIFA World Cup in 2010?",
+              "Which country won the FIFA World Cup in 2026?",
               "Spain"
             ]
           ]
@@ -987,44 +1006,44 @@
           "name": "Set B",
           "questions": [
             [
-              "What was the old name of the country Ghana?",
-              "Gold Coast"
+              "What was the old name of the country Thailand?",
+              "Siam"
             ],
             [
-              "What is the chemical symbol for Gold?",
-              "Au"
+              "What is the chemical symbol for Silver?",
+              "Ag"
             ],
             [
-              "In which country is the Eiffel Tower located?",
-              "France"
+              "In which country are the pyramids of Giza located?",
+              "Egypt"
             ],
             [
-              "What is the valency of oxygen?",
+              "What is the valency of calcium?",
               "Two"
             ],
             [
-              "What is 1 GB equal to in MB?",
-              "1024 MB"
+              "What is 3 GB equal to in MB?",
+              "3072 MB"
             ],
             [
-              "Spell the word: psychology",
-              "psychology"
+              "Spell the word: conscience",
+              "conscience"
             ],
             [
-              "Who is the director of the Nepali movie Jerry on Top?",
-              "Suyog Gurung"
+              "Who is the director of the Nepali movie \"Aa Bata Aama\"?",
+              "Chandra Pant"
             ],
             [
-              "How many provinces are there in Nepal?",
-              "7"
+              "How many districts are there in Madhesh Province of Nepal?",
+              "8"
             ],
             [
-              "What is the study of skin called?",
-              "Dermatology"
+              "What is the study of insects called?",
+              "Entomology"
             ],
             [
-              "Which country won the FIFA World Cup in 2014?",
-              "Germany"
+              "Which team won the ICC Men's T20 World Cup 2026?",
+              "India"
             ]
           ]
         },
@@ -1033,44 +1052,44 @@
           "name": "Set C",
           "questions": [
             [
-              "What was the old name of the country Netherlands?",
-              "Holland"
+              "What was the old name of the country Iran?",
+              "Persia"
             ],
             [
-              "What is the chemical symbol for Sodium?",
-              "Na"
+              "What is the chemical symbol for Calcium?",
+              "Ca"
             ],
             [
-              "In which country is the Taj Mahal located?",
-              "India"
+              "In which country is Mount Fuji located?",
+              "Japan"
             ],
             [
-              "What is the valency of chlorine?",
+              "What is the valency of sodium?",
               "One"
             ],
             [
-              "What is 2048 MB equal to?",
-              "2 GB"
+              "What is 2 TB equal to in GB?",
+              "2048 GB"
             ],
             [
-              "Spell the word: archaeology",
-              "archaeology"
+              "Spell the word: accommodation",
+              "accommodation"
             ],
             [
-              "Who is the director of the Nepali movie Purna Bahadur ko Sarangi?",
-              "Saroj Paudel"
+              "Who is the director of the Nepali movie \"Barah Gaun\"?",
+              "Biraj Bhatta"
             ],
             [
-              "How many districts are there in Gandaki Province?",
-              "11"
+              "How many districts are there in Sudurpashchim Province of Nepal?",
+              "9"
             ],
             [
-              "What is the study of fruits called?",
-              "Pomology"
+              "What is the study of rocks and the Earth's structure called?",
+              "Geology"
             ],
             [
-              "Which country won the FIFA World Cup in 2018?",
-              "France"
+              "Which club won the UEFA Champions League in 2026?",
+              "Paris Saint-Germain"
             ]
           ]
         },
@@ -1079,44 +1098,44 @@
           "name": "Set D",
           "questions": [
             [
-              "What was the old name of the country Myanmar?",
-              "Burma"
+              "What was the old name of the country Ethiopia?",
+              "Abyssinia"
             ],
             [
-              "What is the chemical symbol for Carbon?",
-              "C"
+              "What is the chemical symbol for Mercury?",
+              "Hg"
             ],
             [
-              "In which country is Mount Kilimanjaro located?",
-              "Tanzania"
+              "In which country is Machu Picchu located?",
+              "Peru"
             ],
             [
-              "What is the valency of nitrogen?",
+              "What is the valency of aluminium?",
               "Three"
             ],
             [
-              "What is 512 GB equal to in TB?",
-              "0.5 TB"
+              "What is 1 TB equal to in GB?",
+              "1024 GB"
             ],
             [
-              "Spell the word: diarrhoea / diarrhea",
-              "diarrhoea / diarrhea"
+              "Spell the word: rhythm",
+              "rhythm"
             ],
             [
-              "Who is the director of the Nepali movie Unko Sweater?",
-              "Nabin Chauhan"
+              "Who is the director of the Nepali movie \"Batulo Jun\"?",
+              "Bhuwan K.C"
             ],
             [
-              "How many districts are there in Lumbini Province?",
-              "12"
+              "How many districts are there in Karnali Province of Nepal?",
+              "10"
             ],
             [
-              "What is the study of the heart called?",
-              "Cardiology"
+              "What is the study of weather called?",
+              "Meteorology"
             ],
             [
-              "Which country won the FIFA World Cup in 2022?",
-              "Argentina"
+              "Which country hosted the FIFA World Cup in 2022?",
+              "Qatar"
             ]
           ]
         }

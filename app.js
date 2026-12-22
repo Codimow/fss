@@ -2278,7 +2278,16 @@ const BTN_SECONDARY = cn(
       `;
     }
 
-    const clip = mediaClips.get(q.id) ?? null;
+    // A locally attached file overrides the clip bundled in data.js.
+    const clip =
+      mediaClips.get(q.id) ??
+      (q.clip
+        ? {
+            url: normalizeAssetPath(q.clip),
+            name: q.clip.split("/").pop(),
+            kind: /\.(mp4|webm|mov)$/i.test(q.clip) ? "video" : "audio",
+          }
+        : null);
     const imgSrc = normalizeAssetPath(q.image);
 
     return `
