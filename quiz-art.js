@@ -30,6 +30,21 @@
     return `<img src="pics/${TEAM_LOGOS[idx]}.svg" width="${size}" height="${size}" alt="" class="qz-art">`;
   }
 
+  // Same order as TEAM_LOGOS. Each photo is pics/<folder>/<file>.jpg.
+  var TEAM_MEMBERS = [
+    { folder: "blue", members: [["Ajay Jung Thapa", "Ajay Jung Thapa 9 A"], ["Believe Poudel", "Believe Poudel 9A"], ["Simon Subedi", "Simon Subedi 9B"]] },
+    { folder: "yellow", members: [["Ankit Dhakal", "Ankit Dhakal 9A"], ["Anushree Mishra", "Anushree Mishra 9A"], ["Prabesh Khanal", "Prabesh Khanal 8D"]] },
+    { folder: "green", members: [["Aaradhya Rijal", "Aaradhya Rijal 8A"], ["Chanakya Poudyal", "Chanakya Poudyal 9A"], ["Gireesh Sharma", "Gireesh Sharma 9A"]] },
+    { folder: "red", members: [["Aarush Marahatta", "Aarush Marahatta 9 A"], ["Anurag Pangali", "Anurag Pangali 9A"], ["Dipson Rimal", "Dipson Rimal 8A"]] },
+  ];
+
+  // Photo cards for one team, used by the landing popup and the winners page.
+  function teamPhotos(idx) {
+    const { folder, members } = TEAM_MEMBERS[idx];
+    return `<ul class="members" data-team="${idx}">${members.map(([name, file]) =>
+      `<li><img src="${encodeURI(`pics/${folder}/${file}.jpg`)}" width="366" height="455" alt=""><span>${name}</span></li>`).join("")}</ul>`;
+  }
+
   function badge(color, glyph, size) {
     return svg(
       size || 64,
@@ -179,6 +194,7 @@
     bankFriend: bankFriend,
     timerFriend: timerFriend,
     trophy: trophy,
+    teamPhotos: teamPhotos,
     sparkle: sparkle,
   };
 })();

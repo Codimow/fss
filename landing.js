@@ -8,6 +8,24 @@
   const soundKey = 'quiz-mania-sound';
   let audio;
 
+  // One popup page per team, built from the team links along the bottom.
+  document.querySelectorAll('.menu footer a').forEach((link, index, links) => {
+    const step = (offset, label, path) => {
+      const target = links[(index + offset + links.length) % links.length];
+      return `<a class="squad-step" data-step="${offset}" href="${target.hash}" aria-label="${label}: ${target.textContent}">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="${path}"/></svg></a>`;
+    };
+    pages.insertAdjacentHTML('beforeend', `
+      <section hidden class="squad" id="${link.hash.slice(1)}">
+        <div class="squad-bar">
+          ${step(-1, 'Previous team', 'M20 6L10 16l10 10')}
+          <h2>${QuizArt.teamMascot(index, 96)}${link.textContent}</h2>
+          ${step(1, 'Next team', 'M12 6l10 10-10 10')}
+        </div>
+        ${QuizArt.teamPhotos(index)}
+      </section>`);
+  });
+
   function setSound(enabled) {
     sound.setAttribute('aria-pressed', String(enabled));
     sound.title = enabled ? 'Mute sounds' : 'Enable sounds';
@@ -73,7 +91,7 @@
     }
     for (const section of pages.children) section.hidden = section !== current;
     for (const link of links) {
-      if (link.hash === location.hash) link.setAttribute('aria-current', 'page');
+      if (link.hash === location.hash || link.hash === '#teams' && current.matches('.squad')) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     }
     guide.setAttribute('aria-label', current.querySelector('h2').textContent);
@@ -107,6 +125,11 @@
     if (event.target === guide) closeGuide();
   });
   window.addEventListener('hashchange', showGuide);
+  guide.addEventListener('keydown', event => {
+    const offset = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
+    if (!offset || event.ctrlKey || event.metaKey || event.altKey) return;
+    pages.querySelector(`.squad:not([hidden]) [data-step="${offset}"]`)?.click();
+  });
   window.addEventListener('keydown', event => {
     if (event.key === 'Enter' && !guide.open && event.target === document.body &&
         !event.ctrlKey && !event.metaKey && !event.altKey && !event.repeat) play.click();

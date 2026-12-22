@@ -8,7 +8,10 @@
   const art = window.QuizArt;
   let transferredPayload = null;
   let storageUnavailable = false;
-  let revealed = false;
+  let step = 0; // 0 is the start screen, then one step per finishing place
+  let showPodium = false; // final standings, after the champion screen
+  let drumrollTimer = 0;
+  let audio = null;
   let scoresChanged = false;
   let renderedScores = "";
 
@@ -117,6 +120,16 @@
     return art?.teamMascot(team.index, size) ?? "";
   }
 
+  // Bottom strip, laid out like the team strip on the landing page.
+  function teamStrip(teams, showPlaces) {
+    return `<ol class="team-strip" aria-label="${showPlaces ? "Remaining standings" : "Teams"}">${teams.map(team => `
+      <li${showPlaces ? ` value="${team.rank}"` : ""}>
+        ${showPlaces ? `<span class="strip-place"><span class="winners-sr-only">Place </span>${team.rank}</span>` : ""}
+        ${teamImage(team, 72)}
+        <div><h2>${escapeHtml(team.name)}</h2>${showPlaces ? `<p>${team.score} points</p>` : ""}</div>
+      </li>`).join("")}</ol>`;
+  }
+
   function showReady(payload, teams) {
     const available = hasScores(payload, teams);
     const unmarked = payload?.session.activeQuestion && !payload.session.activeQuestion.resolved
@@ -127,76 +140,297 @@
       : scoresChanged ? "The scores changed. Reveal the updated results when marking is finished."
       : unmarked ? "A question is still open. Only recorded points will be shown."
       : "Reveal the recorded scores when marking is finished.";
-    stage.setAttribute("aria-labelledby", "results-title");
     stage.innerHTML = `
-      <section class="reveal-stage">
-        <div class="reveal-copy">
-          <h1 id="results-title">${heading}</h1>
+      <section class="winners-poster ready">
+        <img class="ready-mascot" src="pics/panda.svg" alt="">
+        <div class="ready-copy">
+          <h1 id="results-title" class="winners-title" tabindex="-1">${heading}</h1>
           <p>${note}</p>
           ${available
-            ? `<button type="button" class="winners-primary" data-winners-action="reveal">${art?.trophy(30) ?? ""}Reveal winners</button>`
+            ? '<button type="button" class="winners-primary" data-winners-action="reveal">Start the results</button>'
             : '<a class="winners-primary" href="quiz.html">Back to quiz</a>'}
-          <div class="reveal-teams" aria-label="Participating teams">${teams.map(team => `<span aria-label="${escapeHtml(team.name)}">${teamImage(team, 48)}</span>`).join("")}</div>
         </div>
-        <img class="reveal-bird" src="pics/bird.svg" alt="Quiz Mania bird mascot" width="400" height="400">
-      </section>`;
+        <img class="ready-mascot" src="pics/bird.svg" alt="">
+      </section>
+      ${teamStrip([...teams].sort((a, b) => a.index - b.index), false)}`;
   }
 
-  function confetti() {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return "";
-    const colors = ["#07488e", "#ffffff", "#e99727", "#2c8997"];
-    return `<div class="reveal-confetti" aria-hidden="true">${Array.from({ length: 28 }, (_, index) => `<i style="--x:${(index * 37 + 8) % 100}%;--delay:${index % 7 * 90}ms;--color:${colors[index % colors.length]}"></i>`).join("")}</div>`;
+  function scoreBurst(score) {
+    const points = Array.from({ length: 36 }, (_, index) => {
+      const radius = index % 2 ? 43 : 49;
+      const angle = index * Math.PI / 18;
+      return `${(50 + radius * Math.cos(angle)).toFixed(1)},${(50 + radius * Math.sin(angle)).toFixed(1)}`;
+    }).join(" ");
+    return `<p class="score-burst"><svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="${points}"/></svg><strong>${score}</strong><span>points</span></p>`;
+  }
+
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  const SOUND_KEY = "quiz-mania-sound";
+  const ordinal = rank => ["1st", "2nd", "3rd", "4th"][rank - 1] ?? `${rank}th`;
+  // Finishing places from last to first. Tied teams share one step.
+  const placesOf = teams => [...new Set(teams.map(team => team.rank))].sort((a, b) => b - a);
+
+  function soundOn() {
+    try {
+      const saved = localStorage.getItem(SOUND_KEY);
+      if (saved !== null) return saved === "true";
+    } catch {}
+    return readPayload()?.session.sound !== false;
+  }
+
+  // One note, or a noise hit when frequency is 0. Times are seconds from now.
+  function tone(frequency, at, length, volume = .08) {
+    const start = audio.currentTime + at;
+    const gain = audio.createGain();
+    gain.gain.setValueAtTime(volume, start);
+    gain.gain.exponentialRampToValueAtTime(.001, start + length);
+    gain.connect(audio.destination);
+    let source;
+    if (frequency) {
+      source = audio.createOscillator();
+      source.type = "triangle";
+      source.frequency.value = frequency;
+    } else {
+      const buffer = audio.createBuffer(1, Math.ceil(audio.sampleRate * length), audio.sampleRate);
+      const data = buffer.getChannelData(0);
+      for (let index = 0; index < data.length; index++) data[index] = Math.random() * 2 - 1;
+      source = audio.createBufferSource();
+      source.buffer = buffer;
+    }
+    source.connect(gain);
+    source.start(start);
+    source.stop(start + length);
+  }
+
+  function playSound(kind) {
+    if (!soundOn() || !window.AudioContext) return;
+    audio ??= new AudioContext();
+    audio.resume();
+    if (kind === "place") {
+      tone(523, 0, .18);
+      tone(784, .12, .35);
+    } else if (kind === "drumroll") {
+      for (let index = 0; index < 48; index++) tone(0, index * .05, .07, .02 + index * .0022);
+    } else {
+      tone(0, 0, .5, .18);
+      [[523, 0], [659, .14], [784, .28], [1047, .44]].forEach(([note, at]) => tone(note, at, .3, .12));
+      [523, 659, 784, 1047].forEach(note => tone(note, .72, 1.6, .07));
+    }
+  }
+
+  // Two cannons from the bottom corners, then a slow fall. Removes itself.
+  function burstConfetti() {
+    if (reducedMotion.matches) return;
+    document.querySelector(".confetti")?.remove();
+    const canvas = document.createElement("canvas");
+    canvas.className = "confetti";
+    canvas.setAttribute("aria-hidden", "true");
+    canvas.width = innerWidth;
+    canvas.height = innerHeight;
+    document.body.append(canvas);
+    const context = canvas.getContext("2d");
+    const colors = ["#ffc52e", "#ffffff", "#ff736d", "#5fb8ed", "#2fc58b"];
+    const scale = canvas.height / 900;
+    const pieces = Array.from({ length: 260 }, (_, index) => {
+      const left = index % 2 === 0;
+      return {
+        x: left ? 0 : canvas.width,
+        y: canvas.height,
+        vx: (left ? 1 : -1) * Math.random() * canvas.width / 75,
+        vy: -(12 + Math.random() * 20) * scale,
+        spin: Math.random() * Math.PI,
+        color: colors[index % colors.length],
+      };
+    });
+    const started = performance.now();
+    let previous = started;
+    requestAnimationFrame(function frame(now) {
+      const delta = Math.min(3, (now - previous) / 16.7);
+      previous = now;
+      context.clearRect(0, 0, canvas.width, canvas.height);
+      for (const piece of pieces) {
+        piece.vx *= Math.pow(.985, delta);
+        piece.vy = Math.min(piece.vy + .5 * scale * delta, 3.2 * scale);
+        piece.x += (piece.vx + Math.sin(piece.spin) * 1.4) * delta;
+        piece.y += piece.vy * delta;
+        piece.spin += .12 * delta;
+        context.save();
+        context.translate(piece.x, piece.y);
+        context.rotate(piece.spin);
+        context.fillStyle = piece.color;
+        context.fillRect(-6, -10 * Math.abs(Math.cos(piece.spin * 1.7)), 12, 20 * Math.abs(Math.cos(piece.spin * 1.7)));
+        context.restore();
+      }
+      if (now - started < 7000 && canvas.isConnected) requestAnimationFrame(frame);
+      else canvas.remove();
+    });
+  }
+
+  function countUp(element) {
+    const target = Number(element.dataset.count);
+    if (reducedMotion.matches) return;
+    const started = performance.now();
+    element.textContent = "0";
+    requestAnimationFrame(function frame(now) {
+      const progress = Math.min(1, (now - started) / 1100);
+      element.textContent = String(Math.round(target * (1 - (1 - progress) ** 3)));
+      if (progress < 1) requestAnimationFrame(frame);
+    });
+  }
+
+  function controls(label) {
+    return `<button type="button" class="winners-primary" data-winners-action="next">${label}</button>`;
+  }
+
+  // Columns keep the landing page team order. `fresh` is the place revealed by this step.
+  function showStandings(teams, lowestShown, fresh) {
+    const top = Math.max(...teams.map(team => team.score), 1);
+    const next = placesOf(teams)[step];
+    const heading = showPodium ? "Final standings" : `${ordinal(lowestShown)} place`;
+    stage.innerHTML = `
+      <section class="winners-poster standings">
+        <h1 id="results-title" class="winners-title" tabindex="-1">${heading}</h1>
+        <ol class="podium" aria-label="Standings">${[...teams].sort((a, b) => a.index - b.index).map(team => {
+          const shown = team.rank >= lowestShown;
+          return `<li data-team="${team.index}" class="${shown ? "shown" : "hidden-place"}${team.rank === fresh ? " fresh" : ""}" style="--height:${shown ? Math.max(.12, team.score / top) : .12}">
+            <div class="podium-team">${teamImage(team, 160)}<h2>${escapeHtml(team.name)}</h2></div>
+            <div class="plinth">
+              ${shown ? `<strong ${team.rank === fresh ? `data-count="${team.score}"` : ""}>${team.score}</strong><span>${ordinal(team.rank)}</span>` : '<strong aria-hidden="true">?</strong><span class="winners-sr-only">Not revealed</span>'}
+            </div>
+          </li>`;
+        }).join("")}</ol>
+        ${showPodium ? controls("Back to the champions") : controls(next === 1 ? "Reveal the champions" : `Reveal ${ordinal(next)} place`)}
+      </section>`;
+    stage.querySelectorAll("[data-count]").forEach(countUp);
+  }
+
+  function showDrumroll() {
+    stage.innerHTML = `
+      <section class="winners-poster drumroll">
+        <i class="spotlight" aria-hidden="true"></i><i class="spotlight" aria-hidden="true"></i>
+        <h1 id="results-title" class="winners-title" tabindex="-1">And the winners are&hellip;</h1>
+        ${controls("Show now")}
+      </section>`;
   }
 
   function showWinners(teams) {
     const leaders = teams.filter(team => team.rank === 1);
-    const others = teams.filter(team => team.rank !== 1);
-    const tied = new Set(teams.map(team => team.score)).size !== teams.length;
-    stage.setAttribute("aria-labelledby", "results-title");
+    const [winner] = leaders;
+    const more = teams.length > leaders.length;
     stage.innerHTML = `
-      <div class="results-heading">
-        <h1 id="results-title" tabindex="-1">${leaders.length === 1 ? "Quiz champions" : "Joint winners"}</h1>
-        <button class="winners-secondary" type="button" data-winners-action="replay">Replay reveal</button>
-      </div>
-      <section class="champions" data-winners-count="${leaders.length}" aria-label="First place">
-        ${confetti()}
-        ${art?.trophy(64) ?? ""}
-        <div class="champion-teams">
-          ${leaders.map(team => `<div class="champion-team">${teamImage(team, 144)}<h2>${escapeHtml(team.name)}</h2></div>`).join("")}
+      ${leaders.length === 1 ? `
+      <section class="winners-poster champion">
+        <h1 id="results-title" class="winners-title" tabindex="-1">${escapeHtml(winner.name)} <em>win!</em></h1>
+        <div class="champion-mascot">${teamImage(winner, 280)}</div>
+        ${art?.teamPhotos(winner.index) ?? ""}
+        ${scoreBurst(winner.score)}
+        ${more ? controls("See final standings") : ""}
+      </section>` : `
+      <section class="winners-poster joint">
+        <h1 id="results-title" class="winners-title" tabindex="-1">Joint winners</h1>
+        <p class="joint-score">${winner.score} points each</p>
+        <div class="joint-teams" data-winners-count="${leaders.length}">
+          ${leaders.map(team => `<div><h2>${teamImage(team, 72)}${escapeHtml(team.name)}</h2>${art?.teamPhotos(team.index) ?? ""}</div>`).join("")}
         </div>
-        <p class="champion-score"><strong>${leaders[0].score}</strong><span>points${leaders.length > 1 ? " each" : ""}</span></p>
-      </section>
-      ${others.length ? `<ol class="runner-list" aria-label="Remaining standings">${others.map(team => `
-        <li value="${team.rank}">
-          <span class="runner-place"><span class="winners-sr-only">Place </span>${team.rank}</span>
-          ${teamImage(team, 64)}
-          <h2>${escapeHtml(team.name)}</h2>
-          <p class="runner-score"><strong>${team.score}</strong>points</p>
-        </li>`).join("")}</ol>` : ""}
-      ${tied ? '<p class="winners-note">Tied teams share the same place.</p>' : ""}`;
+        ${more ? controls("See final standings") : ""}
+      </section>`}`;
+    const score = stage.querySelector(".score-burst strong");
+    if (score) {
+      score.dataset.count = winner.score;
+      countUp(score);
+    }
   }
 
   function render() {
     const payload = readPayload();
     const teams = rankedTeams(payload);
     renderedScores = JSON.stringify(teams.map(team => [team.id, team.score]));
-    if (revealed && hasScores(payload, teams)) showWinners(teams);
-    else showReady(payload, teams);
+    const places = placesOf(teams);
+    if (!step || !hasScores(payload, teams)) {
+      step = 0;
+      showReady(payload, teams);
+    } else if (showPodium) showStandings(teams, 1);
+    else if (step < places.length) showStandings(teams, places[step - 1], places[step - 1]);
+    else if (drumrollTimer) showDrumroll();
+    else showWinners(teams);
+    const sound = document.querySelector('[data-winners-action="sound"]');
+    sound.textContent = soundOn() ? "Sound on" : "Sound off";
+    document.querySelector('[data-winners-action="replay"]').hidden = !step;
+  }
+
+  function stopShow() {
+    clearTimeout(drumrollTimer);
+    drumrollTimer = 0;
+    showPodium = false;
+    document.querySelector(".confetti")?.remove();
+    audio?.close();
+    audio = null;
+  }
+
+  function celebrate() {
+    clearTimeout(drumrollTimer);
+    drumrollTimer = 0;
+    render();
+    playSound("fanfare");
+    burstConfetti();
+    focusStage();
+  }
+
+  function focusStage() {
+    (stage.querySelector('[data-winners-action="next"], [data-winners-action="reveal"]') ?? document.getElementById("results-title"))
+      .focus({ preventScroll: true });
+  }
+
+  // Forward one step. The button, Space, Enter and presentation clickers all land here.
+  function advance() {
+    const teams = rankedTeams(readPayload());
+    if (!hasScores(readPayload(), teams)) return;
+    const total = placesOf(teams).length;
+    if (drumrollTimer) return celebrate();
+    if (step === total) {
+      showPodium = !showPodium;
+      render();
+    } else {
+      step += 1;
+      scoresChanged = false;
+      if (step === total) {
+        if (reducedMotion.matches) return celebrate();
+        drumrollTimer = setTimeout(celebrate, 2600);
+        render();
+        playSound("drumroll");
+      } else {
+        render();
+        playSound("place");
+      }
+    }
+    focusStage();
+  }
+
+  function back() {
+    if (!step) return;
+    const wasPodium = showPodium;
+    stopShow();
+    if (!wasPodium) step -= 1;
+    render();
+    focusStage();
   }
 
   document.addEventListener("click", async event => {
     const button = event.target.closest?.("[data-winners-action]");
     if (!button) return;
-    if (button.dataset.winnersAction === "reveal") {
-      revealed = true;
-      scoresChanged = false;
+    const action = button.dataset.winnersAction;
+    if (action === "reveal" || action === "next") advance();
+    else if (action === "replay") {
+      stopShow();
+      step = 0;
       render();
-      document.getElementById("results-title").focus({ preventScroll: true });
-    } else if (button.dataset.winnersAction === "replay") {
-      revealed = false;
-      render();
-      stage.querySelector('[data-winners-action="reveal"]')?.focus({ preventScroll: true });
-    } else if (button.dataset.winnersAction === "fullscreen") {
+      focusStage();
+    } else if (action === "sound") {
+      const enabled = !soundOn();
+      try { localStorage.setItem(SOUND_KEY, String(enabled)); } catch {}
+      if (!enabled) { audio?.close(); audio = null; }
+      button.textContent = enabled ? "Sound on" : "Sound off";
+    } else if (action === "fullscreen") {
       try {
         if (document.fullscreenElement) await document.exitFullscreen();
         else await document.documentElement.requestFullscreen();
@@ -204,6 +438,15 @@
         button.textContent = "Fullscreen unavailable";
       }
     }
+  });
+
+  document.addEventListener("keydown", event => {
+    if (event.repeat || event.ctrlKey || event.metaKey || event.altKey) return;
+    const forward = ["ArrowRight", "PageDown", " ", "Enter"].includes(event.key);
+    // A focused button or link keeps its own Space and Enter behaviour.
+    if ((event.key === " " || event.key === "Enter") && event.target.closest?.("a, button")) return;
+    if (forward) { event.preventDefault(); advance(); }
+    else if (event.key === "ArrowLeft" || event.key === "PageUp") { event.preventDefault(); back(); }
   });
 
   document.addEventListener("fullscreenchange", () => {
@@ -217,7 +460,8 @@
     const teams = rankedTeams(readPayload());
     if (renderedScores === JSON.stringify(teams.map(team => [team.id, team.score]))) return;
     scoresChanged = true;
-    revealed = false;
+    stopShow();
+    step = 0;
     render();
   });
 

@@ -7,6 +7,7 @@
   <title>Fluorescent Quiz Mania · Fluorescent Secondary School 2083</title>
   <link rel="icon" href="favicon.ico">
   <link rel="stylesheet" href="landing.css">
+  <script src="quiz-art.js" defer></script>
   <script src="landing.js" defer></script>
 </head>
 <body>
@@ -76,13 +77,11 @@
       <path d="M6 12C15 69 82 95 99 59C117 19 45 19 68 66C83 96 132 97 189 66M157 62L191 65L175 96"/>
     </svg>
   </section>
-  <footer>
-    <a href="#teams" aria-label="Meet the four teams" aria-haspopup="dialog">
-      <span><img src="pics/blue-avengers.svg" alt="">Blue Avengers</span>
-      <span><img src="pics/yellow-lions.svg" alt="">Yellow Lions</span>
-      <span><img src="pics/green-emeralds.svg" alt="">Green Emeralds</span>
-      <span><img src="pics/red-tigers.svg" alt="">Red Tigers</span>
-    </a>
+  <footer aria-label="Teams">
+    <a href="#blue-avengers" aria-haspopup="dialog"><img src="pics/blue-avengers.svg" alt="">Blue Avengers</a>
+    <a href="#yellow-lions" aria-haspopup="dialog"><img src="pics/yellow-lions.svg" alt="">Yellow Lions</a>
+    <a href="#green-emeralds" aria-haspopup="dialog"><img src="pics/green-emeralds.svg" alt="">Green Emeralds</a>
+    <a href="#red-tigers" aria-haspopup="dialog"><img src="pics/red-tigers.svg" alt="">Red Tigers</a>
   </footer>
 </main>
 <dialog aria-label="Quiz guide">
@@ -168,26 +167,26 @@
 </section>
 
 <section hidden class="sec" id="teams"><div class="wrap"><h2>Meet the teams</h2><p class="sub">Each captain answers for the team. Teammates can help.</p><div class="grid g4">
-  <article class="card team">
+  <a class="card team" href="#blue-avengers">
     <div class="top"><img class="av" src="pics/blue-avengers.svg" alt=""></div>
     <h3>Blue Avengers</h3>
     <p>3 members</p>
-  </article>
-  <article class="card team">
+  </a>
+  <a class="card team" href="#yellow-lions">
     <div class="top"><img class="av" src="pics/yellow-lions.svg" alt=""></div>
     <h3>Yellow Lions</h3>
     <p>3 members</p>
-  </article>
-  <article class="card team">
+  </a>
+  <a class="card team" href="#green-emeralds">
     <div class="top"><img class="av" src="pics/green-emeralds.svg" alt=""></div>
     <h3>Green Emeralds</h3>
     <p>3 members</p>
-  </article>
-  <article class="card team">
+  </a>
+  <a class="card team" href="#red-tigers">
     <div class="top"><img class="av" src="pics/red-tigers.svg" alt=""></div>
     <h3>Red Tigers</h3>
     <p>3 members</p>
-  </article>
+  </a>
 </div></div></section>
 
 <section hidden id="scoring">

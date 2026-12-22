@@ -7,19 +7,21 @@
   <title>Winners | Quiz Mania 2083</title>
   <link rel="icon" href="favicon.ico">
   <link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/archivo-black-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="winners.css">
 </head>
 <body class="winners-view">
   <header class="winners-header">
     <a class="winners-brand" href="index.html" aria-label="Quiz Mania main menu"><img src="pics/logo.jpg" alt=""><span>Quiz Mania</span></a>
     <nav aria-label="Results controls">
+      <button type="button" data-winners-action="replay" hidden>Start again</button>
+      <button type="button" data-winners-action="sound">Sound on</button>
       <a href="leaderboard.html">Leaderboard</a>
       <a href="quiz.html">Back to quiz</a>
       <button type="button" data-winners-action="fullscreen" aria-pressed="false">Fullscreen</button>
     </nav>
   </header>
-  <main id="winners-stage" tabindex="-1"></main>
-  <footer class="winners-footer">Fluorescent Secondary School &middot; Quiz 2083</footer>
+  <main id="winners-stage" aria-labelledby="results-title"></main>
   <script src="data.js"></script>
   <script src="quiz-art.js"></script>
   <script src="winners.js"></script>
