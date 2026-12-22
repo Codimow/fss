@@ -185,31 +185,31 @@
   background: var(--option-accent) !important;
 }
 .round-content [data-action="choose-category"][data-category="History"] {
-  --option-art: url("pics/options/history.svg"); --option-fill: #fff2d5; --option-selected: #ffdf91; --option-accent: #a36c14;
+  --option-art: url("../pics/options/history.svg"); --option-fill: #fff2d5; --option-selected: #ffdf91; --option-accent: #a36c14;
 }
 .round-content [data-action="choose-category"][data-category="Sports"] {
-  --option-art: url("pics/options/sports.svg"); --option-fill: #e6f5eb; --option-selected: #bce7ce; --option-accent: #167459;
+  --option-art: url("../pics/options/sports.svg"); --option-fill: #e6f5eb; --option-selected: #bce7ce; --option-accent: #167459;
 }
 .round-content [data-action="choose-category"][data-category="Science & Technology"] {
-  --option-art: url("pics/options/science.svg"); --option-fill: #e0f5f6; --option-selected: #afe2e8; --option-accent: #087d96;
+  --option-art: url("../pics/options/science.svg"); --option-fill: #e0f5f6; --option-selected: #afe2e8; --option-accent: #087d96;
 }
 .round-content [data-action="choose-category"][data-category="Maths"] {
-  --option-art: url("pics/options/maths.svg"); --option-fill: #f0ebfc; --option-selected: #d9cafa; --option-accent: #6c4ca1;
+  --option-art: url("../pics/options/maths.svg"); --option-fill: #f0ebfc; --option-selected: #d9cafa; --option-accent: #6c4ca1;
 }
 .round-content [data-action="choose-category"][data-category="Current Affairs"] {
-  --option-art: url("pics/options/current-affairs.svg"); --option-fill: #eaf1ff; --option-selected: #c7daff; --option-accent: #266ab0;
+  --option-art: url("../pics/options/current-affairs.svg"); --option-fill: #eaf1ff; --option-selected: #c7daff; --option-accent: #266ab0;
 }
 .round-content [data-action="choose-category"][data-category="Movie/Music"] {
-  --option-art: url("pics/options/movie-music.svg"); --option-fill: #ffede6; --option-selected: #ffd0bb; --option-accent: #b4563d;
+  --option-art: url("../pics/options/movie-music.svg"); --option-fill: #ffede6; --option-selected: #ffd0bb; --option-accent: #b4563d;
 }
 .round-content [data-action="select-tier"][data-tier="Gold"] {
-  --option-art: url("pics/options/gold.svg"); --option-fill: #fff2d0; --option-selected: #ffdf8c; --option-accent: #a36c14;
+  --option-art: url("../pics/options/gold.svg"); --option-fill: #fff2d0; --option-selected: #ffdf8c; --option-accent: #a36c14;
 }
 .round-content [data-action="select-tier"][data-tier="Diamond"] {
-  --option-art: url("pics/options/diamond.svg"); --option-fill: #e0f4f7; --option-selected: #afe5ed; --option-accent: #087d96;
+  --option-art: url("../pics/options/diamond.svg"); --option-fill: #e0f4f7; --option-selected: #afe5ed; --option-accent: #087d96;
 }
 .round-content [data-action="select-tier"][data-tier="Platinum"] {
-  --option-art: url("pics/options/platinum.svg"); --option-fill: #eeedf8; --option-selected: #d3cbee; --option-accent: #6c4ca1;
+  --option-art: url("../pics/options/platinum.svg"); --option-fill: #eeedf8; --option-selected: #d3cbee; --option-accent: #6c4ca1;
 }
 .round-content [data-action="select-tier"] {
   min-height: 350px;

@@ -1,12 +1,12 @@
 /* Nepal Premier League round: a mascot for each question, in the quiz's own style. */
-[data-question-id="npl_1"], [data-question="npl_1"] { --tint: #ffe6cf; --art: url(pics/npl/chitwan.svg); --name: "Chitwan Rhinos"; }
-[data-question-id="npl_2"], [data-question="npl_2"] { --tint: #ffe0ee; --art: url(pics/npl/janakpur.svg); --name: "Janakpur Bolts"; }
-[data-question-id="npl_3"], [data-question="npl_3"] { --tint: #d9efff; --art: url(pics/npl/karnali.svg); --name: "Karnali Yaks"; }
-[data-question-id="npl_4"], [data-question="npl_4"] { --tint: #ffe0de; --art: url(pics/npl/lumbini.svg); --name: "Lumbini Lions"; }
-[data-question-id="npl_5"], [data-question="npl_5"] { --tint: #f7e3e7; --art: url(pics/npl/pokhara.svg); --name: "Pokhara Avengers"; }
-[data-question-id="npl_6"], [data-question="npl_6"] { --tint: #eee3fa; --art: url(pics/npl/kathmandu.svg); --name: "Kathmandu Gorkhas"; }
-[data-question-id="npl_7"], [data-question="npl_7"] { --tint: #e8e2ff; --art: url(pics/npl/sudurpaschim.svg); --name: "Sudurpaschim Royals"; }
-[data-question-id="npl_8"], [data-question="npl_8"] { --tint: #fff0c2; --art: url(pics/npl/biratnagar.svg); --name: "Biratnagar Kings"; }
+[data-question-id="npl_1"], [data-question="npl_1"] { --tint: #ffe6cf; --art: url(../pics/npl/chitwan.svg); --name: "Chitwan Rhinos"; }
+[data-question-id="npl_2"], [data-question="npl_2"] { --tint: #ffe0ee; --art: url(../pics/npl/janakpur.svg); --name: "Janakpur Bolts"; }
+[data-question-id="npl_3"], [data-question="npl_3"] { --tint: #d9efff; --art: url(../pics/npl/karnali.svg); --name: "Karnali Yaks"; }
+[data-question-id="npl_4"], [data-question="npl_4"] { --tint: #ffe0de; --art: url(../pics/npl/lumbini.svg); --name: "Lumbini Lions"; }
+[data-question-id="npl_5"], [data-question="npl_5"] { --tint: #f7e3e7; --art: url(../pics/npl/pokhara.svg); --name: "Pokhara Avengers"; }
+[data-question-id="npl_6"], [data-question="npl_6"] { --tint: #eee3fa; --art: url(../pics/npl/kathmandu.svg); --name: "Kathmandu Gorkhas"; }
+[data-question-id="npl_7"], [data-question="npl_7"] { --tint: #e8e2ff; --art: url(../pics/npl/sudurpaschim.svg); --name: "Sudurpaschim Royals"; }
+[data-question-id="npl_8"], [data-question="npl_8"] { --tint: #fff0c2; --art: url(../pics/npl/biratnagar.svg); --name: "Biratnagar Kings"; }
 
 #main-stage [data-round="npl"] [data-action="open-question"] {
   position: relative; justify-content: flex-end; overflow: hidden; gap: 0; min-height: 190px; padding: 8px 8px 10px;

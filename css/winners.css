@@ -1,18 +1,18 @@
 @font-face {
   font-family: "Archivo Black";
-  src: url("fonts/archivo-black-latin-400-normal.woff2") format("woff2");
+  src: url("../fonts/archivo-black-latin-400-normal.woff2") format("woff2");
   font-weight: 900;
   font-display: swap;
 }
 @font-face {
   font-family: "Space Grotesk";
-  src: url("fonts/space-grotesk-latin-700-normal.woff2") format("woff2");
+  src: url("../fonts/space-grotesk-latin-700-normal.woff2") format("woff2");
   font-weight: 700;
   font-display: swap;
 }
 @font-face {
   font-family: "DM Sans";
-  src: url("fonts/dm-sans-latin-600-normal.woff2") format("woff2");
+  src: url("../fonts/dm-sans-latin-600-normal.woff2") format("woff2");
   font-weight: 600;
   font-display: swap;
 }
