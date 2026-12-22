@@ -1,0 +1,14 @@
+/* National anthem button. */
+.actions { flex-wrap: wrap; }
+.actions .flag { fill: #dc143c; stroke: #003893; stroke-width: 2.5; width: .95em; }
+.actions .flag .mark { fill: #fff; stroke: none; }
+.actions .anthem[aria-pressed=true] { background: var(--yellow); }
+/* Portrait: the three buttons take two rows, so the rows above give up some height. */
+@media (max-aspect-ratio: 1/1) {
+  .poster { grid-template-rows: 8% 33% 32% 6% 21%; }
+  .mascot { top: 57%; }
+}
+@media (max-aspect-ratio: 1/1) and (max-height: 640px) {
+  .actions { font-size: 13px; gap: .5em; }
+  .actions a { padding: .6em .9em; }
+}
